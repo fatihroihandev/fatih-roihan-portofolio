@@ -23,7 +23,10 @@ function animator(step) {
     let last = 0;
 
     function frame(now) {
-        const dt = Math.min((now - last) / 1000, 1 / 20);
+        // rAF timestamps are frame-start times and can be slightly EARLIER than the
+        // performance.now() taken in start(): a negative dt makes damp() negative and
+        // kicks the value backwards (visible as shaking). First frame uses one tick.
+        const dt = last ? Math.min(Math.max((now - last) / 1000, 0), 1 / 20) : 1 / 60;
         last = now;
         if (step(dt) === false) {
             running = false;
@@ -35,7 +38,7 @@ function animator(step) {
     return function start() {
         if (running) return;
         running = true;
-        last = performance.now();
+        last = 0;
         requestAnimationFrame(frame);
     };
 }
@@ -72,7 +75,7 @@ function runPreloader() {
     const start = performance.now();
 
     function tick(now) {
-        const t = Math.min((now - start) / duration, 1);
+        const t = Math.min(Math.max((now - start) / duration, 0), 1);
         const eased = 1 - Math.pow(1 - t, 3);
         count.textContent = String(Math.round(eased * 100));
         bar.style.transform = `scaleX(${eased.toFixed(3)})`;
@@ -500,18 +503,29 @@ function initHeroPointer() {
     window.addEventListener("scroll", () => (rect = null), { passive: true });
 }
 
+// Buttons lean gently toward the pointer.
+// Stability rules (the old version shook):
+//  - hover is decided against the element's RESTING box, never its moved box,
+//    so the element's own motion can't toggle enter/leave in a loop;
+//  - the pull is a capped, eased function of the pointer offset (a few px max),
+//    so entering at an edge never makes the element lurch;
+//  - the resting box is re-measured after scroll/resize.
 function initMagnetic() {
-    document.querySelectorAll(".button, .theme-toggle, .hero__scroll").forEach((element) => {
-        const strength = element.classList.contains("button--lg") ? 0.3 : 0.22;
-        let center = null;
-        const p = { x: 0, y: 0, tx: 0, ty: 0 };
+    const MARGIN = 14; // px of extra reach around the resting box before letting go
+    let active = null;
 
-        const start = animator((dt) => {
-            const k = damp(10, dt);
+    const items = Array.from(document.querySelectorAll(".button, .theme-toggle, .hero__scroll")).map((element) => {
+        const max = element.classList.contains("button--lg") ? 7 : 5;
+        const p = { x: 0, y: 0, tx: 0, ty: 0 };
+        const item = { element, rest: null, p };
+
+        item.start = animator((dt) => {
+            const k = damp(9, dt);
             p.x += (p.tx - p.x) * k;
             p.y += (p.ty - p.y) * k;
-            const settled = Math.abs(p.tx - p.x) < 0.05 && Math.abs(p.ty - p.y) < 0.05;
+            const settled = Math.abs(p.tx - p.x) < 0.02 && Math.abs(p.ty - p.y) < 0.02;
             if (settled && p.tx === 0 && p.ty === 0) {
+                p.x = p.y = 0;
                 element.style.transform = "";
                 element.classList.remove("is-magnetic");
                 return false;
@@ -520,27 +534,70 @@ function initMagnetic() {
             return !settled;
         });
 
-        element.addEventListener("pointerenter", () => {
-            const rect = element.getBoundingClientRect();
-            // Measure the resting centre even if the element is still drifting back.
-            center = { x: rect.left + rect.width / 2 - p.x, y: rect.top + rect.height / 2 - p.y };
-            element.classList.add("is-magnetic");
-        });
+        item.measure = () => {
+            const r = element.getBoundingClientRect();
+            // Subtract the current offset: the resting box, even mid-animation.
+            item.rest = { left: r.left - p.x, top: r.top - p.y, width: r.width, height: r.height };
+        };
 
-        element.addEventListener("pointermove", (event) => {
-            if (!center) return;
-            p.tx = (event.clientX - center.x) * strength;
-            p.ty = (event.clientY - center.y) * strength;
-            start();
-        });
+        item.pull = (clientX, clientY) => {
+            const { left, top, width, height } = item.rest;
+            // -1..1 across the box, softened so the centre is calm and the edge is capped.
+            const nx = Math.max(-1, Math.min(1, (clientX - (left + width / 2)) / (width / 2)));
+            const ny = Math.max(-1, Math.min(1, (clientY - (top + height / 2)) / (height / 2)));
+            const ease = (v) => Math.sign(v) * (1 - (1 - Math.abs(v)) ** 2);
+            p.tx = ease(nx) * max;
+            p.ty = ease(ny) * max * 0.7;
+            item.start();
+        };
 
-        element.addEventListener("pointerleave", () => {
-            center = null;
+        item.release = () => {
             p.tx = 0;
             p.ty = 0;
-            start();
+            item.start();
+        };
+
+        element.addEventListener("pointerenter", (event) => {
+            if (active === item) return;
+            if (active) active.release();
+            active = item;
+            item.measure();
+            element.classList.add("is-magnetic");
+            item.pull(event.clientX, event.clientY);
         });
+
+        return item;
     });
+
+    if (!items.length) return;
+
+    window.addEventListener(
+        "pointermove",
+        (event) => {
+            if (!active) return;
+            const { left, top, width, height } = active.rest;
+            const inside =
+                event.clientX >= left - MARGIN &&
+                event.clientX <= left + width + MARGIN &&
+                event.clientY >= top - MARGIN &&
+                event.clientY <= top + height + MARGIN;
+            if (inside) active.pull(event.clientX, event.clientY);
+            else {
+                active.release();
+                active = null;
+            }
+        },
+        { passive: true }
+    );
+
+    const forget = () => {
+        if (!active) return;
+        active.release();
+        active = null;
+    };
+    window.addEventListener("scroll", forget, { passive: true });
+    window.addEventListener("resize", forget, { passive: true });
+    document.addEventListener("pointerleave", forget);
 }
 
 // ---------- Programmer details ----------
@@ -610,7 +667,7 @@ function countUp(element) {
     const duration = 1400;
     const start = performance.now();
     function frame(now) {
-        const t = Math.min((now - start) / duration, 1);
+        const t = Math.min(Math.max((now - start) / duration, 0), 1);
         const eased = 1 - Math.pow(1 - t, 4);
         element.textContent = String(Math.round(eased * target));
         if (t < 1) requestAnimationFrame(frame);
