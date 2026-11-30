@@ -1,0 +1,70 @@
+{
+    "slug": "document-to-video-pipeline",
+    "order": 12,
+    "featured": false,
+    "category": "saas",
+    "kind": "personal",
+    "status": "prototype",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "TypeScript",
+        "Fastify",
+        "React",
+        "Vite",
+        "Remotion",
+        "FFmpeg",
+        "SQLite",
+        "Piper TTS"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.automation",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Imports PDF, DOCX and PPTX course documents",
+            "Every narration claim linked to the source passage it came from",
+            "Concept graph that orders topics before they are explained",
+            "15 animated scene types rendered with Remotion",
+            "Offline text-to-speech with an Indonesian pronunciation normaliser",
+            "Editable script and storyboard with quality checks before rendering"
+        ],
+        "outcome": "",
+        "title": "Document-to-Video Production Pipeline",
+        "summary": "A local-first tool that turns course documents into short vertical explainer videos, with every narrated claim traced back to its source.",
+        "problem": "Turning written course material into short videos by hand is slow, and automatic tools easily say things the source never said.",
+        "built": "A pipeline that reads documents, builds a concept graph, writes an editable script and storyboard, and renders narrated 9:16 videos.",
+        "role": "Architecture and development.",
+        "tags": [
+            "Video Automation",
+            "Text-to-Speech",
+            "Source Tracing"
+        ]
+    },
+    "id": {
+        "features": [
+            "Impor dokumen kursus PDF, DOCX, dan PPTX",
+            "Setiap klaim narasi terhubung ke bagian sumber asalnya",
+            "Graf konsep yang mengurutkan topik sebelum dijelaskan",
+            "15 jenis adegan animasi yang dirender dengan Remotion",
+            "Text-to-speech offline dengan normalisasi pelafalan bahasa Indonesia",
+            "Naskah dan storyboard yang bisa diedit, dengan pemeriksaan kualitas sebelum render"
+        ],
+        "outcome": "",
+        "title": "Pipeline Produksi Dokumen ke Video",
+        "summary": "Tool lokal yang mengubah dokumen kursus menjadi video penjelasan vertikal pendek, dengan setiap klaim narasi bisa ditelusuri ke sumbernya.",
+        "problem": "Mengubah materi kursus tertulis menjadi video pendek secara manual itu lambat, dan tools otomatis mudah menyebut hal yang tidak pernah ada di sumbernya.",
+        "built": "Pipeline yang membaca dokumen, membangun graf konsep, menulis naskah dan storyboard yang bisa diedit, lalu merender video 9:16 bernarasi.",
+        "role": "Arsitektur dan pengembangan.",
+        "tags": [
+            "Otomasi Video",
+            "Text-to-Speech",
+            "Penelusuran Sumber"
+        ]
+    }
+}

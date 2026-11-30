@@ -1,0 +1,71 @@
+{
+    "slug": "ai-business-operations-platform",
+    "order": 4,
+    "featured": true,
+    "category": "saas",
+    "kind": "personal",
+    "status": "in-development",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "BullMQ",
+        "Redis",
+        "Anthropic, OpenAI and Gemini APIs",
+        "Tailwind CSS"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.automation",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Command center that coordinates specialised AI agents and a reusable skills library",
+            "Campaigns, SEO, content library, social media autopilot and ad management",
+            "CRM, leads, proposals and a freelance office",
+            "Multi-blog publisher (this site's articles are published through it)",
+            "Finance overview",
+            "Background job queue for long-running agent work"
+        ],
+        "outcome": "",
+        "title": "AI Business Operations Platform",
+        "summary": "A command center where coordinated AI agents run marketing, content and lead generation for a solo business, with a person approving risky actions.",
+        "problem": "Running marketing, content, sales follow-up and finance alone takes more time than a solo business owner has, and fully automatic AI tools act without oversight.",
+        "built": "A web platform where AI agents work through campaigns, SEO, content and leads, while background workers handle long tasks and approval gates keep a human in control.",
+        "role": "Product design, architecture and development.",
+        "tags": [
+            "AI Agents",
+            "Automation",
+            "Human Approval"
+        ]
+    },
+    "id": {
+        "features": [
+            "Pusat kendali yang mengoordinasikan agen AI khusus dan pustaka skill yang bisa dipakai ulang",
+            "Kampanye, SEO, pustaka konten, autopilot media sosial, dan manajemen iklan",
+            "CRM, leads, proposal, dan kantor freelance",
+            "Publisher multi-blog (artikel situs ini dipublikasikan lewat platform ini)",
+            "Ringkasan keuangan",
+            "Antrean pekerjaan latar belakang untuk tugas agen yang panjang"
+        ],
+        "outcome": "",
+        "title": "Platform Operasional Bisnis Berbasis AI",
+        "summary": "Pusat kendali tempat agen AI yang terkoordinasi menjalankan marketing, konten, dan pencarian leads untuk bisnis solo, dengan persetujuan manusia untuk aksi berisiko.",
+        "problem": "Mengurus marketing, konten, follow-up penjualan, dan keuangan sendirian memakan waktu lebih banyak dari yang dimiliki pemilik bisnis solo, sementara tools AI otomatis penuh bertindak tanpa pengawasan.",
+        "built": "Platform web tempat agen AI mengerjakan kampanye, SEO, konten, dan leads, sementara worker latar belakang menangani tugas panjang dan gerbang persetujuan menjaga manusia tetap memegang kendali.",
+        "role": "Desain produk, arsitektur, dan pengembangan.",
+        "tags": [
+            "Agen AI",
+            "Otomasi",
+            "Persetujuan Manusia"
+        ]
+    }
+}

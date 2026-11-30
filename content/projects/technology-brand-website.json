@@ -1,0 +1,62 @@
+{
+    "slug": "technology-brand-website",
+    "order": 16,
+    "featured": false,
+    "category": "saas",
+    "kind": "personal",
+    "status": "in-development",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS 4"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.sv2",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Home, about, what we do and technology pages",
+            "Products and ecosystem overview",
+            "Articles section and contact page",
+            "Generated sitemap"
+        ],
+        "outcome": "",
+        "title": "Technology Brand Website",
+        "summary": "The corporate website for my own technology brand, presenting its products, ecosystem and articles.",
+        "problem": "The products and tools I build needed one home that explains what the brand does and how the pieces fit together.",
+        "built": "A multi-page corporate site covering the brand, its technology, products, ecosystem, articles and contact.",
+        "role": "Design and development.",
+        "tags": [
+            "Corporate Site",
+            "Brand",
+            "Next.js"
+        ]
+    },
+    "id": {
+        "features": [
+            "Halaman beranda, tentang, layanan, dan teknologi",
+            "Ringkasan produk dan ekosistem",
+            "Bagian artikel dan halaman kontak",
+            "Sitemap yang dibuat otomatis"
+        ],
+        "outcome": "",
+        "title": "Website Brand Teknologi",
+        "summary": "Website korporat untuk brand teknologi milik saya sendiri, yang menampilkan produk, ekosistem, dan artikelnya.",
+        "problem": "Produk dan tools yang saya bangun membutuhkan satu rumah yang menjelaskan apa yang dikerjakan brand ini dan bagaimana semuanya saling terhubung.",
+        "built": "Situs korporat multi-halaman yang mencakup brand, teknologi, produk, ekosistem, artikel, dan kontak.",
+        "role": "Desain dan pengembangan.",
+        "tags": [
+            "Situs Korporat",
+            "Brand",
+            "Next.js"
+        ]
+    }
+}

@@ -127,6 +127,15 @@
     .theme-toggle { width: 36px; height: 36px; }
 }
 
+@media (max-width: 760px) {
+    .case-block { grid-template-columns: 1fr; }
+    .case-hero__links, .case-hero__links .button { width: 100%; }
+    .case-nav { grid-template-columns: 1fr; }
+    .case-nav__link--prev, .case-nav__link--next, .case-nav__all { grid-column: auto; grid-row: auto; }
+    .case-nav__link--next { text-align: left; }
+    .case-nav__all { order: 3; justify-self: center; }
+}
+
 @media (max-width: 400px) {
     .container { width: min(100% - 2rem, var(--container)); }
     .navbar__logo { font-size: 0.95rem; }

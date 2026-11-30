@@ -1,0 +1,68 @@
+{
+    "slug": "rnd-standardization-platform",
+    "order": 5,
+    "featured": true,
+    "category": "enterprise",
+    "kind": "enterprise",
+    "status": "",
+    "confidential": true,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "PHP 8",
+        "Yii2 Advanced",
+        "MySQL / MariaDB",
+        "Highcharts",
+        "PhpSpreadsheet",
+        "TinyMCE"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.systems",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "R&D Standardization Platform",
+        "summary": "A centralized enterprise web platform with a daily work log, transfer protocol, and comparison matrix.",
+        "problem": "Research and development workflows needed to be standardized across processes and documentation stages.",
+        "built": "A centralized enterprise web platform with a daily work log, transfer protocol, and comparison matrix.",
+        "role": "Analysis, design, and development.",
+        "tags": [
+            "Workflow Automation",
+            "Audit-Ready Logs",
+            "Enterprise Governance"
+        ],
+        "features": [
+            "Daily analytical work log with method forms for chromatography, GC, dissolution and titration",
+            "Formula calculations, review and revision flow, PDF and Excel recaps",
+            "Transfer protocols and comparison matrices",
+            "Dissolution profile comparison",
+            "Formula development and pre-formulation records",
+            "Equipment capacity, roadmap and standardization tracking"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Platform Standardisasi R&D",
+        "summary": "Platform web enterprise terpusat dengan daily work log, transfer protocol, dan comparison matrix.",
+        "problem": "Alur kerja riset dan pengembangan perlu distandarisasi di berbagai proses dan tahap dokumentasi.",
+        "built": "Platform web enterprise terpusat dengan daily work log, transfer protocol, dan comparison matrix.",
+        "role": "Analisis, desain, dan pengembangan.",
+        "tags": [
+            "Otomasi Alur Kerja",
+            "Log Siap Audit",
+            "Tata Kelola Enterprise"
+        ],
+        "features": [
+            "Log kerja harian analitik dengan formulir metode kromatografi, GC, disolusi, dan titrasi",
+            "Perhitungan formula, alur review dan revisi, rekap PDF dan Excel",
+            "Protokol transfer dan matriks perbandingan",
+            "Perbandingan profil disolusi",
+            "Catatan pengembangan formula dan praformulasi",
+            "Pelacakan kapasitas alat, roadmap, dan standardisasi"
+        ],
+        "outcome": ""
+    }
+}

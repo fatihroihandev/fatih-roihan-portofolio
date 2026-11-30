@@ -1,0 +1,71 @@
+{
+    "slug": "e-cpb-digital-compliance-system",
+    "order": 2,
+    "featured": true,
+    "category": "enterprise",
+    "kind": "enterprise",
+    "status": "in-development",
+    "confidential": true,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "TypeScript",
+        "Fastify 5",
+        "Vue 3",
+        "Pinia",
+        "Vite",
+        "MySQL",
+        "Oracle",
+        "Vitest",
+        "ExcelJS"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.systems",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "E-CPB Digital Compliance System",
+        "summary": "A digital manufacturing compliance platform digitizing production batch records, step-by-step verification, and GMP procedural governance.",
+        "problem": "Good Manufacturing Practice (CPB/GMP) protocols require strict digital batch documentation, verification, and procedural control.",
+        "built": "A digital manufacturing compliance platform digitizing production batch records, step-by-step verification, and GMP procedural governance.",
+        "role": "Architecture and development.",
+        "tags": [
+            "GMP Compliance",
+            "Batch Records",
+            "Procedural Control"
+        ],
+        "features": [
+            "Electronic batch manufacturing records replacing paper forms",
+            "Production batch tracking from start to close",
+            "Weighing workflow: scan, process and close",
+            "Line clearance records before each production run",
+            "Equipment management and role-based access control",
+            "Migration of an existing PHP system, mapping its actions one by one to a modern TypeScript stack"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Sistem E-CPB",
+        "summary": "Platform kepatuhan manufaktur digital yang mendigitalkan catatan batch produksi, verifikasi bertahap, dan tata kelola prosedur CPB.",
+        "problem": "Protokol Cara Pembuatan Obat yang Baik (CPOB/CPB) memerlukan dokumentasi batch digital yang ketat, verifikasi, dan kontrol prosedural.",
+        "built": "Platform kepatuhan manufaktur digital yang mendigitalkan catatan batch produksi, verifikasi bertahap, dan tata kelola prosedur CPB.",
+        "role": "Arsitektur dan pengembangan.",
+        "tags": [
+            "Kepatuhan CPB/GMP",
+            "Catatan Batch Digital",
+            "Kontrol Prosedur"
+        ],
+        "features": [
+            "Catatan pengolahan batch elektronik yang menggantikan formulir kertas",
+            "Pelacakan batch produksi dari awal hingga ditutup",
+            "Alur penimbangan: scan, proses, dan tutup",
+            "Catatan line clearance sebelum setiap proses produksi",
+            "Manajemen peralatan dan hak akses berbasis peran",
+            "Migrasi sistem PHP lama, memetakan setiap aksinya satu per satu ke stack TypeScript modern"
+        ],
+        "outcome": ""
+    }
+}

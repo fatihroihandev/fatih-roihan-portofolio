@@ -1,0 +1,47 @@
+{
+    "slug": "company-profile-business-website",
+    "order": 13,
+    "featured": false,
+    "category": "client",
+    "kind": "client",
+    "status": "in-development",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.sv2",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "Company Profile & Business Website",
+        "summary": "A bespoke corporate profile website and digital showcase platform tailored to the company's brand positioning and client inquiries.",
+        "problem": "A company requires a clear, credible corporate online presence and structured product release communication.",
+        "built": "A bespoke corporate profile website and digital showcase platform tailored to the company's brand positioning and client inquiries.",
+        "role": "Design and development.",
+        "tags": [
+            "Corporate Identity",
+            "Responsive Architecture",
+            "Client Inquiries"
+        ],
+        "features": [],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Company Profile & Website Bisnis",
+        "summary": "Website profil perusahaan kustom dan platform showcase digital yang disesuaikan dengan positioning brand serta kebutuhan interaksi klien.",
+        "problem": "Sebuah perusahaan membutuhkan kehadiran online yang kredibel, komunikasi bisnis yang jelas, dan penyampaian rilis produk yang terstruktur.",
+        "built": "Website profil perusahaan kustom dan platform showcase digital yang disesuaikan dengan positioning brand serta kebutuhan interaksi klien.",
+        "role": "Desain dan pengembangan.",
+        "tags": [
+            "Identitas Korporat",
+            "Arsitektur Responsif",
+            "Integrasi Kontak Klien"
+        ],
+        "features": [],
+        "outcome": ""
+    }
+}

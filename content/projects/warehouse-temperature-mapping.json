@@ -1,0 +1,65 @@
+{
+    "slug": "warehouse-temperature-mapping",
+    "order": 8,
+    "featured": false,
+    "category": "enterprise",
+    "kind": "enterprise",
+    "status": "",
+    "confidential": true,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "PHP 8",
+        "Yii2 Advanced",
+        "MySQL / MariaDB",
+        "AdminLTE 3",
+        "PhpSpreadsheet"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.systems",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "Warehouse Temperature Mapping",
+        "summary": "A multi-zone temperature monitoring and mapping application with threshold anomaly logging, sensor zone tracking, and compliance reports.",
+        "problem": "Pharmaceutical storage requires continuous temperature monitoring and zone mapping to prevent product degradation.",
+        "built": "A multi-zone temperature monitoring and mapping application with threshold anomaly logging, sensor zone tracking, and compliance reports.",
+        "role": "Requirements analysis and development.",
+        "tags": [
+            "Multi-Zone Mapping",
+            "Threshold Alerts",
+            "Compliance Reports"
+        ],
+        "features": [
+            "Temperature mapping records per storage zone",
+            "Master list of mapping points",
+            "Instrument status tracking",
+            "Attachment upload and download for supporting documents",
+            "Instrument reports with Excel export"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Pemetaan Suhu Gudang",
+        "summary": "Aplikasi pemantauan dan pemetaan suhu multi-zona dengan pencatatan anomali ambang batas, pelacakan sensor, dan laporan kepatuhan.",
+        "problem": "Penyimpanan produk farmasi memerlukan pemantauan suhu berkelanjutan dan pemetaan zona untuk mencegah degradasi kualitas produk.",
+        "built": "Aplikasi pemantauan dan pemetaan suhu multi-zona dengan pencatatan anomali ambang batas, pelacakan sensor, dan laporan kepatuhan.",
+        "role": "Analisis kebutuhan dan pengembangan.",
+        "tags": [
+            "Pemetaan Multi-Zona",
+            "Peringatan Ambang Batas",
+            "Laporan Kepatuhan"
+        ],
+        "features": [
+            "Catatan pemetaan suhu per zona penyimpanan",
+            "Daftar master titik pemetaan",
+            "Pelacakan status instrumen",
+            "Unggah dan unduh lampiran dokumen pendukung",
+            "Laporan instrumen dengan ekspor Excel"
+        ],
+        "outcome": ""
+    }
+}

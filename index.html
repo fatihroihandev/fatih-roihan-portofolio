@@ -283,7 +283,7 @@
             <div id="primary-navigation" class="navbar__menu">
                 <ul class="navbar__links">
                     <li><a href="#services" data-i18n="nav.services">Services</a></li>
-                    <li><a href="#portfolio" data-i18n="nav.work">Portfolio</a></li>
+                    <li><a href="portfolio/" data-i18n="nav.work" data-i18n-href-en="portfolio/" data-i18n-href-id="id/portfolio/">Portfolio</a></li>
                     <li><a href="#process" data-i18n="nav.process">Process</a></li>
                     <li><a href="#about" data-i18n="nav.about">About</a></li>
                     <li><a href="articles/" data-i18n="nav.articles" data-i18n-href-en="articles/" data-i18n-href-id="id/articles/">Articles</a></li>
@@ -742,231 +742,109 @@
                     <p class="section-description" data-i18n="work.desc">A curated showcase of real digital systems I have engineered, ranging from internal enterprise operations and compliance platforms to custom client websites and SaaS ventures.</p>
                 </header>
 
-                <!-- Filter Controls -->
-                <div class="project-filter" role="tablist" aria-label="Filter portfolio projects">
-                    <button type="button" class="project-filter__btn is-active" data-filter="all" aria-pressed="true" data-i18n="work.filter.all">All Projects</button>
-                    <button type="button" class="project-filter__btn" data-filter="enterprise" aria-pressed="false" data-i18n="work.filter.enterprise">Internal Enterprise Systems</button>
-                    <button type="button" class="project-filter__btn" data-filter="client" aria-pressed="false" data-i18n="work.filter.client">Client Projects</button>
-                    <button type="button" class="project-filter__btn" data-filter="saas" aria-pressed="false" data-i18n="work.filter.saas">SaaS &amp; Personal Products</button>
-                </div>
-
+                <!-- PROJECTS_FEATURED_START -->
                 <div class="projects">
-                    <!-- Project 1: Client Website (in development) -->
-                    <article class="project" data-category="client">
-                        <p class="project__tags">
-                            <span class="project__kind project__kind--client" data-i18n="work.kind.client">Client Project</span>
-                            <span class="project__kind project__kind--muted" data-i18n="work.status.dev">In Active Development</span>
-                        </p>
-                        <h3 class="project__title" data-i18n="w1.title">Company Profile &amp; Business Website</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w1.problem">A company requires a clear, credible corporate online presence and structured product release communication.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w1.built">A bespoke corporate profile website and digital showcase platform tailored to the company's brand positioning and client inquiries.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w1.role">Design and development.</dd></div>
-                        </dl>
-                        <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w1.tag1">Corporate Identity</span>
-                            <span class="project__pill" data-i18n="w1.tag2">Responsive Architecture</span>
-                            <span class="project__pill" data-i18n="w1.tag3">Client Inquiries</span>
-                        </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20business%20%2F%20company%20profile%20website." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.sv2" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w1" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 2: Enterprise R&D Platform -->
                     <article class="project" data-category="enterprise">
                         <p class="project__tags">
-                            <span class="project__kind" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
+                            <span class="project__kind project__kind--enterprise" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
                             <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
                         </p>
-                        <h3 class="project__title" data-i18n="w3.title">R&amp;D Standardization Platform</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w3.problem">Research and development workflows needed to be standardized across processes and documentation stages.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w3.built">A centralized enterprise web platform with a daily work log, transfer protocol, and comparison matrix.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w3.role">Analysis, design, and development.</dd></div>
-                        </dl>
+                        <h3 class="project__title"><a class="project__link" href="portfolio/employee-operations-hub/" data-i18n-href-en="portfolio/employee-operations-hub/" data-i18n-href-id="id/portfolio/employee-operations-hub/" data-i18n-inline-en="Employee Operations Hub" data-i18n-inline-id="Sistem Operasional Karyawan">Employee Operations Hub</a></h3>
+                        <p class="project__summary" data-i18n-inline-en="An integrated operational platform managing rule-based shift swapping, multi-tiered leave approvals, and recruitment tracking." data-i18n-inline-id="Platform operasional terintegrasi untuk mengelola pertukaran shift berbasis aturan, persetujuan cuti berjenjang, dan pelacakan rekrutmen.">An integrated operational platform managing rule-based shift swapping, multi-tiered leave approvals, and recruitment tracking.</p>
                         <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w3.tag1">Workflow Automation</span>
-                            <span class="project__pill" data-i18n="w3.tag2">Audit-Ready Logs</span>
-                            <span class="project__pill" data-i18n="w3.tag3">Enterprise Governance</span>
+                            <span class="project__pill" data-i18n-inline-en="Shift Exchange Logic" data-i18n-inline-id="Logika Tukar Shift">Shift Exchange Logic</span>
+                            <span class="project__pill" data-i18n-inline-en="Leave Approvals" data-i18n-inline-id="Persetujuan Cuti">Leave Approvals</span>
+                            <span class="project__pill" data-i18n-inline-en="Recruitment Pipeline" data-i18n-inline-id="Pipeline Rekrutmen">Recruitment Pipeline</span>
                         </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20custom%20business%20system%20or%20internal%20tool." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.systems" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w3" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
+                        <div class="project__action" aria-hidden="true">
+                            <span class="project__cta" data-i18n="work.view">View case study</span>
                         </div>
                     </article>
-
-                    <!-- Project 3: Sistem Pencatatan Instrumen -->
                     <article class="project" data-category="enterprise">
                         <p class="project__tags">
-                            <span class="project__kind" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
+                            <span class="project__kind project__kind--enterprise" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
                             <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
                         </p>
-                        <h3 class="project__title" data-i18n="w5.title">Instrument Logging System</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w5.problem">Laboratory and operational instruments required reliable usage logs, calibration tracking, and audit-ready maintenance records.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w5.built">A dedicated digital logging system to track instrument status, log calibration cycles, record usage history, and prevent downtime.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w5.role">System design and development.</dd></div>
-                        </dl>
+                        <h3 class="project__title"><a class="project__link" href="portfolio/e-cpb-digital-compliance-system/" data-i18n-href-en="portfolio/e-cpb-digital-compliance-system/" data-i18n-href-id="id/portfolio/e-cpb-digital-compliance-system/" data-i18n-inline-en="E-CPB Digital Compliance System" data-i18n-inline-id="Sistem E-CPB">E-CPB Digital Compliance System</a></h3>
+                        <p class="project__summary" data-i18n-inline-en="A digital manufacturing compliance platform digitizing production batch records, step-by-step verification, and GMP procedural governance." data-i18n-inline-id="Platform kepatuhan manufaktur digital yang mendigitalkan catatan batch produksi, verifikasi bertahap, dan tata kelola prosedur CPB.">A digital manufacturing compliance platform digitizing production batch records, step-by-step verification, and GMP procedural governance.</p>
                         <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w5.tag1">Instrument Tracking</span>
-                            <span class="project__pill" data-i18n="w5.tag2">Calibration Logs</span>
-                            <span class="project__pill" data-i18n="w5.tag3">Audit Trail</span>
+                            <span class="project__pill" data-i18n-inline-en="GMP Compliance" data-i18n-inline-id="Kepatuhan CPB/GMP">GMP Compliance</span>
+                            <span class="project__pill" data-i18n-inline-en="Batch Records" data-i18n-inline-id="Catatan Batch Digital">Batch Records</span>
+                            <span class="project__pill" data-i18n-inline-en="Procedural Control" data-i18n-inline-id="Kontrol Prosedur">Procedural Control</span>
                         </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20custom%20business%20system%20or%20internal%20tool." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.systems" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w5" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
+                        <div class="project__action" aria-hidden="true">
+                            <span class="project__cta" data-i18n="work.view">View case study</span>
                         </div>
                     </article>
-
-                    <!-- Project 4: Sistem Operasional Karyawan -->
-                    <article class="project" data-category="enterprise">
-                        <p class="project__tags">
-                            <span class="project__kind" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
-                            <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
-                        </p>
-                        <h3 class="project__title" data-i18n="w6.title">Employee Operations Hub</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w6.problem">Coordinating employee leave authorizations, 24/7 shift exchanges, and hiring pipelines caused administrative bottlenecks.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w6.built">An integrated operational platform managing rule-based shift swapping, multi-tiered leave approvals, and recruitment tracking.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w6.role">Workflow logic and development.</dd></div>
-                        </dl>
-                        <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w6.tag1">Shift Exchange Logic</span>
-                            <span class="project__pill" data-i18n="w6.tag2">Leave Approvals</span>
-                            <span class="project__pill" data-i18n="w6.tag3">Recruitment Pipeline</span>
-                        </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20custom%20business%20system%20or%20internal%20tool." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.systems" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w6" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 5: Pelacakan Registrasi Produk -->
-                    <article class="project" data-category="enterprise">
-                        <p class="project__tags">
-                            <span class="project__kind" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
-                            <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
-                        </p>
-                        <h3 class="project__title" data-i18n="w7.title">Product Registration Tracking</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w7.problem">Tracking regulatory product submissions and multi-stage approval milestones across external authorities was difficult to monitor.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w7.built">A centralized compliance tracking system monitoring registration progress, document requirements, deadlines, and authority feedback.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w7.role">System architecture and development.</dd></div>
-                        </dl>
-                        <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w7.tag1">Regulatory Milestones</span>
-                            <span class="project__pill" data-i18n="w7.tag2">Status Dashboard</span>
-                            <span class="project__pill" data-i18n="w7.tag3">Compliance Timeline</span>
-                        </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20custom%20business%20system%20or%20internal%20tool." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.systems" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w7" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 6: Pemetaan Suhu Gudang -->
-                    <article class="project" data-category="enterprise">
-                        <p class="project__tags">
-                            <span class="project__kind" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
-                            <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
-                        </p>
-                        <h3 class="project__title" data-i18n="w8.title">Warehouse Temperature Mapping</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w8.problem">Pharmaceutical storage requires continuous temperature monitoring and zone mapping to prevent product degradation.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w8.built">A multi-zone temperature monitoring and mapping application with threshold anomaly logging, sensor zone tracking, and compliance reports.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w8.role">Requirements analysis and development.</dd></div>
-                        </dl>
-                        <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w8.tag1">Multi-Zone Mapping</span>
-                            <span class="project__pill" data-i18n="w8.tag2">Threshold Alerts</span>
-                            <span class="project__pill" data-i18n="w8.tag3">Compliance Reports</span>
-                        </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20custom%20business%20system%20or%20internal%20tool." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.systems" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w8" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 7: Sistem E-CPB -->
-                    <article class="project" data-category="enterprise">
-                        <p class="project__tags">
-                            <span class="project__kind" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
-                            <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
-                        </p>
-                        <h3 class="project__title" data-i18n="w9.title">E-CPB Digital Compliance System</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w9.problem">Good Manufacturing Practice (CPB/GMP) protocols require strict digital batch documentation, verification, and procedural control.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w9.built">A digital manufacturing compliance platform digitizing production batch records, step-by-step verification, and GMP procedural governance.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w9.role">Architecture and development.</dd></div>
-                        </dl>
-                        <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w9.tag1">GMP Compliance</span>
-                            <span class="project__pill" data-i18n="w9.tag2">Batch Records</span>
-                            <span class="project__pill" data-i18n="w9.tag3">Procedural Control</span>
-                        </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20custom%20business%20system%20or%20internal%20tool." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.systems" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w9" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
-                        </div>
-                    </article>
-
-                    <!-- Project 8: SaaS Affiliate Academy -->
                     <article class="project" data-category="saas">
                         <p class="project__tags">
                             <span class="project__kind project__kind--saas" data-i18n="work.kind.saas">SaaS Platform</span>
                             <span class="project__kind project__kind--muted" data-i18n="work.status.dev">In Active Development</span>
                         </p>
-                        <h3 class="project__title" data-i18n="w4.title">Affiliate Academy Platform</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w4.problem">Affiliate marketers need an integrated digital workspace and structured interactive learning environment instead of scattered tools.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w4.built">An interactive educational SaaS and workspace platform (affiliateacademy.site) featuring 8 practical workspaces, curriculum modules, and tiered access management.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w4.role">Founder, system architecture, and development.</dd></div>
-                        </dl>
+                        <h3 class="project__title"><a class="project__link" href="portfolio/affiliate-academy-platform/" data-i18n-href-en="portfolio/affiliate-academy-platform/" data-i18n-href-id="id/portfolio/affiliate-academy-platform/" data-i18n-inline-en="Affiliate Academy Platform" data-i18n-inline-id="Platform Affiliate Academy">Affiliate Academy Platform</a></h3>
+                        <p class="project__summary" data-i18n-inline-en="An interactive educational SaaS and workspace platform (affiliateacademy.site) featuring 8 practical workspaces, curriculum modules, and tiered access management." data-i18n-inline-id="Platform SaaS edukasi dan workspace interaktif (affiliateacademy.site) yang dilengkapi 8 ruang kerja praktik, kurikulum terstruktur, dan manajemen akses berjenjang.">An interactive educational SaaS and workspace platform (affiliateacademy.site) featuring 8 practical workspaces, curriculum modules, and tiered access management.</p>
                         <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w4.tag1">Interactive Workspaces</span>
-                            <span class="project__pill" data-i18n="w4.tag2">Multi-Tier Access</span>
-                            <span class="project__pill" data-i18n="w4.tag3">Cloud-Native SaaS</span>
+                            <span class="project__pill" data-i18n-inline-en="Interactive Workspaces" data-i18n-inline-id="Workspace Interaktif">Interactive Workspaces</span>
+                            <span class="project__pill" data-i18n-inline-en="Multi-Tier Access" data-i18n-inline-id="Akses Berjenjang">Multi-Tier Access</span>
+                            <span class="project__pill" data-i18n-inline-en="Cloud-Native SaaS" data-i18n-inline-id="SaaS Cloud-Native">Cloud-Native SaaS</span>
                         </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20developing%20a%20SaaS%20or%20digital%20product." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.saas" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w4" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
+                        <div class="project__action" aria-hidden="true">
+                            <span class="project__cta" data-i18n="work.view">View case study</span>
                         </div>
                     </article>
-
-                    <!-- Project 9: This Portfolio Website -->
                     <article class="project" data-category="saas">
                         <p class="project__tags">
                             <span class="project__kind project__kind--personal" data-i18n="work.kind.personal">Personal Platform</span>
-                            <span class="project__kind project__kind--muted" data-i18n="work.status.production">Live Production</span>
+                            <span class="project__kind project__kind--muted" data-i18n="work.status.dev">In Active Development</span>
                         </p>
-                        <h3 class="project__title" data-i18n="w2.title">This Portfolio Website</h3>
-                        <dl class="project__facts">
-                            <div><dt data-i18n="work.problem">Context</dt><dd data-i18n="w2.problem">A freelance portfolio needed to explain services clearly and make contact easy for Indonesian and international clients.</dd></div>
-                            <div><dt data-i18n="work.built">What I built</dt><dd data-i18n="w2.built">A production-grade, zero-bloat static web platform featuring instant dual-language switching, dynamic dark/light theme engine, and direct WhatsApp acquisition workflows.</dd></div>
-                            <div><dt data-i18n="work.role">My role</dt><dd data-i18n="w2.role">Design, content structure, and development.</dd></div>
-                        </dl>
+                        <h3 class="project__title"><a class="project__link" href="portfolio/ai-business-operations-platform/" data-i18n-href-en="portfolio/ai-business-operations-platform/" data-i18n-href-id="id/portfolio/ai-business-operations-platform/" data-i18n-inline-en="AI Business Operations Platform" data-i18n-inline-id="Platform Operasional Bisnis Berbasis AI">AI Business Operations Platform</a></h3>
+                        <p class="project__summary" data-i18n-inline-en="A command center where coordinated AI agents run marketing, content and lead generation for a solo business, with a person approving risky actions." data-i18n-inline-id="Pusat kendali tempat agen AI yang terkoordinasi menjalankan marketing, konten, dan pencarian leads untuk bisnis solo, dengan persetujuan manusia untuk aksi berisiko.">A command center where coordinated AI agents run marketing, content and lead generation for a solo business, with a person approving risky actions.</p>
                         <div class="project__highlights">
-                            <span class="project__pill" data-i18n="w2.tag1">Zero-Bloat Performance</span>
-                            <span class="project__pill" data-i18n="w2.tag2">Dynamic Dark/Light Engine</span>
-                            <span class="project__pill" data-i18n="w2.tag3">Bilingual (ID/EN)</span>
+                            <span class="project__pill" data-i18n-inline-en="AI Agents" data-i18n-inline-id="Agen AI">AI Agents</span>
+                            <span class="project__pill" data-i18n-inline-en="Automation" data-i18n-inline-id="Otomasi">Automation</span>
+                            <span class="project__pill" data-i18n-inline-en="Human Approval" data-i18n-inline-id="Persetujuan Manusia">Human Approval</span>
                         </div>
-                        <div class="project__action">
-                            <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'd%20like%20to%20discuss%20a%20portfolio%20%2F%20personal%20brand%20website." class="text-link"
-                                data-contact="whatsapp" data-wa-message="contact.whatsapp.sv3" data-i18n="work.discuss"
-                                data-track="whatsapp_click" data-track-location="project-w2" target="_blank" rel="noopener noreferrer">Discuss Similar Project</a>
+                        <div class="project__action" aria-hidden="true">
+                            <span class="project__cta" data-i18n="work.view">View case study</span>
+                        </div>
+                    </article>
+                    <article class="project" data-category="enterprise">
+                        <p class="project__tags">
+                            <span class="project__kind project__kind--enterprise" data-i18n="work.kind.enterprise">Enterprise Internal Tool</span>
+                            <span class="project__kind project__kind--muted" data-i18n="work.status.confidential">Confidential / NDA</span>
+                        </p>
+                        <h3 class="project__title"><a class="project__link" href="portfolio/rnd-standardization-platform/" data-i18n-href-en="portfolio/rnd-standardization-platform/" data-i18n-href-id="id/portfolio/rnd-standardization-platform/" data-i18n-inline-en="R&amp;D Standardization Platform" data-i18n-inline-id="Platform Standardisasi R&amp;D">R&amp;D Standardization Platform</a></h3>
+                        <p class="project__summary" data-i18n-inline-en="A centralized enterprise web platform with a daily work log, transfer protocol, and comparison matrix." data-i18n-inline-id="Platform web enterprise terpusat dengan daily work log, transfer protocol, dan comparison matrix.">A centralized enterprise web platform with a daily work log, transfer protocol, and comparison matrix.</p>
+                        <div class="project__highlights">
+                            <span class="project__pill" data-i18n-inline-en="Workflow Automation" data-i18n-inline-id="Otomasi Alur Kerja">Workflow Automation</span>
+                            <span class="project__pill" data-i18n-inline-en="Audit-Ready Logs" data-i18n-inline-id="Log Siap Audit">Audit-Ready Logs</span>
+                            <span class="project__pill" data-i18n-inline-en="Enterprise Governance" data-i18n-inline-id="Tata Kelola Enterprise">Enterprise Governance</span>
+                        </div>
+                        <div class="project__action" aria-hidden="true">
+                            <span class="project__cta" data-i18n="work.view">View case study</span>
+                        </div>
+                    </article>
+                    <article class="project" data-category="saas">
+                        <p class="project__tags">
+                            <span class="project__kind project__kind--saas" data-i18n="work.kind.saas">SaaS Platform</span>
+                            <span class="project__kind project__kind--muted" data-i18n="work.status.dev">In Active Development</span>
+                        </p>
+                        <h3 class="project__title"><a class="project__link" href="portfolio/digital-invitation-builder/" data-i18n-href-en="portfolio/digital-invitation-builder/" data-i18n-href-id="id/portfolio/digital-invitation-builder/" data-i18n-inline-en="No-Code Digital Invitation Builder" data-i18n-inline-id="Pembuat Undangan Digital Tanpa Coding">No-Code Digital Invitation Builder</a></h3>
+                        <p class="project__summary" data-i18n-inline-en="A SaaS where anyone can design a digital invitation or greeting page with a visual editor, share it, and collect RSVPs and wishes." data-i18n-inline-id="SaaS tempat siapa pun bisa mendesain undangan atau halaman ucapan digital dengan editor visual, membagikannya, dan mengumpulkan RSVP serta ucapan tamu.">A SaaS where anyone can design a digital invitation or greeting page with a visual editor, share it, and collect RSVPs and wishes.</p>
+                        <div class="project__highlights">
+                            <span class="project__pill" data-i18n-inline-en="Visual Editor" data-i18n-inline-id="Editor Visual">Visual Editor</span>
+                            <span class="project__pill" data-i18n-inline-en="RSVP" data-i18n-inline-id="RSVP">RSVP</span>
+                            <span class="project__pill" data-i18n-inline-en="Payments" data-i18n-inline-id="Pembayaran">Payments</span>
+                        </div>
+                        <div class="project__action" aria-hidden="true">
+                            <span class="project__cta" data-i18n="work.view">View case study</span>
                         </div>
                     </article>
                 </div>
+                <div class="projects__more">
+                    <a href="portfolio/" data-i18n-href-en="portfolio/" data-i18n-href-id="id/portfolio/" class="button button--secondary button--lg" data-i18n-inline-en="See all projects (16)" data-i18n-inline-id="Lihat semua proyek (16)">See all projects (16)</a>
+                </div>
+                <!-- PROJECTS_FEATURED_END -->
             </div>
         </section>
 
@@ -1082,7 +960,7 @@
                 <h2 class="site-footer__heading" data-i18n="footer.nav">Navigate</h2>
                 <ul>
                     <li><a href="#services" data-i18n="nav.services">Services</a></li>
-                    <li><a href="#portfolio" data-i18n="nav.work">Portfolio</a></li>
+                    <li><a href="portfolio/" data-i18n="nav.work" data-i18n-href-en="portfolio/" data-i18n-href-id="id/portfolio/">Portfolio</a></li>
                     <li><a href="#process" data-i18n="nav.process">Process</a></li>
                     <li><a href="#about" data-i18n="nav.about">About</a></li>
                     <li><a href="articles/" data-i18n="nav.articles" data-i18n-href-en="articles/" data-i18n-href-id="id/articles/">Articles</a></li>
