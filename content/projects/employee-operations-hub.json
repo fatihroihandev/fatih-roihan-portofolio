@@ -1,0 +1,66 @@
+{
+    "slug": "employee-operations-hub",
+    "order": 1,
+    "featured": true,
+    "category": "enterprise",
+    "kind": "enterprise",
+    "status": "",
+    "confidential": true,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "PHP 8",
+        "Yii2 Advanced",
+        "MySQL / MariaDB",
+        "AdminLTE 3",
+        "FullCalendar",
+        "mPDF"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.systems",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "Employee Operations Hub",
+        "summary": "An integrated operational platform managing rule-based shift swapping, multi-tiered leave approvals, and recruitment tracking.",
+        "problem": "Coordinating employee leave authorizations, 24/7 shift exchanges, and hiring pipelines caused administrative bottlenecks.",
+        "built": "An integrated operational platform managing rule-based shift swapping, multi-tiered leave approvals, and recruitment tracking.",
+        "role": "Workflow logic and development.",
+        "tags": [
+            "Shift Exchange Logic",
+            "Leave Approvals",
+            "Recruitment Pipeline"
+        ],
+        "features": [
+            "Leave requests with balance tracking and a multi-level approval chain",
+            "24/7 shift schedules with employee shift-swap requests",
+            "Manpower requisition with requester, manager and HR approvals, signed uploads and PDF export",
+            "Contract evaluation, employee transfer and termination workflows",
+            "Attendance, holidays, positions and on-the-job training records"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Sistem Operasional Karyawan",
+        "summary": "Platform operasional terintegrasi untuk mengelola pertukaran shift berbasis aturan, persetujuan cuti berjenjang, dan pelacakan rekrutmen.",
+        "problem": "Koordinasi izin cuti karyawan, pertukaran shift kerja 24/7, dan alur rekrutmen kerap memicu hambatan administratif.",
+        "built": "Platform operasional terintegrasi untuk mengelola pertukaran shift berbasis aturan, persetujuan cuti berjenjang, dan pelacakan rekrutmen.",
+        "role": "Logika alur kerja dan pengembangan.",
+        "tags": [
+            "Logika Tukar Shift",
+            "Persetujuan Cuti",
+            "Pipeline Rekrutmen"
+        ],
+        "features": [
+            "Pengajuan cuti dengan saldo cuti dan persetujuan berjenjang",
+            "Jadwal shift 24/7 dengan pengajuan tukar shift antar karyawan",
+            "Permintaan tenaga kerja dengan persetujuan pemohon, manajer, dan HR, unggah dokumen bertanda tangan, dan ekspor PDF",
+            "Alur evaluasi kontrak, mutasi, dan pemutusan hubungan kerja",
+            "Data absensi, hari libur, jabatan, dan on-the-job training"
+        ],
+        "outcome": ""
+    }
+}

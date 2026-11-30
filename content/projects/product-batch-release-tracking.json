@@ -1,0 +1,67 @@
+{
+    "slug": "product-batch-release-tracking",
+    "order": 10,
+    "featured": false,
+    "category": "enterprise",
+    "kind": "enterprise",
+    "status": "",
+    "confidential": true,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "PHP 8",
+        "Yii2 Advanced",
+        "MySQL / MariaDB",
+        "AdminLTE 3",
+        "PhpSpreadsheet"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.systems",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Batch release workflow from batch record receipt to release",
+            "Certificate of analysis receipt and release conditions",
+            "Batch handover and transfer between departments",
+            "Material and document master data",
+            "Change control records and logbook",
+            "Reports with Excel export"
+        ],
+        "outcome": "",
+        "title": "Product Batch Release Tracking",
+        "summary": "An internal system that tracks every manufactured batch through the documents and checks it needs before it can be released.",
+        "problem": "Releasing a finished product batch depends on several documents and handovers between departments, which were hard to follow on paper and spreadsheets.",
+        "built": "A web application that records each step of the batch release workflow, with master data, change control and reports.",
+        "role": "System design and development.",
+        "tags": [
+            "Batch Release",
+            "Document Control",
+            "Audit Trail"
+        ]
+    },
+    "id": {
+        "features": [
+            "Alur rilis batch dari penerimaan catatan batch hingga rilis",
+            "Penerimaan certificate of analysis dan kondisi rilis",
+            "Serah terima dan transfer batch antar departemen",
+            "Data master material dan dokumen",
+            "Catatan change control dan logbook",
+            "Laporan dengan ekspor Excel"
+        ],
+        "outcome": "",
+        "title": "Pelacakan Rilis Batch Produk",
+        "summary": "Sistem internal yang melacak setiap batch hasil produksi melalui dokumen dan pemeriksaan yang dibutuhkan sebelum bisa dirilis.",
+        "problem": "Rilis batch produk jadi bergantung pada beberapa dokumen dan serah terima antar departemen, yang sulit dipantau lewat kertas dan spreadsheet.",
+        "built": "Aplikasi web yang mencatat setiap langkah alur rilis batch, lengkap dengan data master, change control, dan laporan.",
+        "role": "Desain sistem dan pengembangan.",
+        "tags": [
+            "Rilis Batch",
+            "Kontrol Dokumen",
+            "Jejak Audit"
+        ]
+    }
+}

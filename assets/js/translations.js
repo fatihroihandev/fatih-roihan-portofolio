@@ -156,6 +156,10 @@ export const translations = {
         "work.status.confidential": "Confidential / NDA",
         "work.status.dev": "In Active Development",
         "work.status.production": "Live Production",
+        "work.status.internal": "In Internal Use",
+        "work.status.prototype": "Prototype",
+        "work.view": "View case study",
+        "work.all": "See all projects",
 
         "work.problem": "Context",
         "work.built": "What I built",
@@ -468,6 +472,10 @@ export const translations = {
         "work.status.confidential": "Konfidensial / NDA",
         "work.status.dev": "Dalam Tahap Pengembangan",
         "work.status.production": "Live Produksi",
+        "work.status.internal": "Dipakai Internal",
+        "work.status.prototype": "Prototipe",
+        "work.view": "Lihat studi kasus",
+        "work.all": "Lihat semua proyek",
 
         "work.problem": "Konteks",
         "work.built": "Yang saya bangun",

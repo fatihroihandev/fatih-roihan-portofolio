@@ -106,7 +106,7 @@ id = id
     // Asset and in-site paths are one directory deeper.
     .replace(/(href|src)="assets\//g, '$1="../assets/')
     .replace(/srcset="([^"]*)"/g, (m, list) => `srcset="${list.replace(/(^|,\s*)assets\//g, "$1../assets/")}"`)
-    .replace(/href="id\/articles\//g, 'href="articles/')
+    .replace(/href="id\/(articles|portfolio)\//g, 'href="$1/')
     // i18n.js rewrites hrefs from these at runtime; they must resolve from /id/ too.
     .replace(/data-i18n-href-id="id\//g, 'data-i18n-href-id="')
     .replace(/data-i18n-href-en="(?!https?:|\.\.\/)/g, 'data-i18n-href-en="../');

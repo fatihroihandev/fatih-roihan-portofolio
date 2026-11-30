@@ -1,0 +1,71 @@
+{
+    "slug": "trading-research-lab",
+    "order": 11,
+    "featured": false,
+    "category": "saas",
+    "kind": "personal",
+    "status": "in-development",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Alembic",
+        "pandas",
+        "LightGBM",
+        "Next.js",
+        "Docker"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.saas",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Strategy definition language with validation and fingerprinting",
+            "Backtest and evaluation pipeline with null controls and pre-registered research cycles",
+            "Market data ingestion in read-only mode",
+            "Machine learning research workflows (LightGBM, Random Forest filter)",
+            "Signal dashboard with journal and performance views, plus an admin strategy lab",
+            "Risk engine running in paper mode; live trading is deliberately disabled"
+        ],
+        "outcome": "The research log records negative results as well as positive ones: in one cycle, none of 168 candidate strategies passed the tests. The point of the lab is to reject weak ideas early, not to promise returns.",
+        "title": "Trading Research & Signal Platform",
+        "summary": "A research lab for testing trading strategies with pre-registered experiments, and a signal platform built on top of it. No live trading.",
+        "problem": "Most trading strategies look good only because they were fitted to past data. Finding out whether an edge is real needs strict, repeatable testing.",
+        "built": "A research pipeline that defines strategies in a small DSL and tests them against null controls, plus a signal-only web platform with dashboards and an admin lab.",
+        "role": "Research, architecture and development.",
+        "tags": [
+            "Backtesting",
+            "Machine Learning",
+            "Risk Controls"
+        ]
+    },
+    "id": {
+        "features": [
+            "Bahasa definisi strategi dengan validasi dan fingerprinting",
+            "Pipeline backtest dan evaluasi dengan kontrol nol dan siklus riset yang direncanakan di awal",
+            "Pengambilan data pasar dalam mode baca saja",
+            "Alur riset machine learning (LightGBM, filter Random Forest)",
+            "Dashboard sinyal dengan jurnal dan tampilan performa, serta lab strategi untuk admin",
+            "Mesin risiko berjalan dalam mode simulasi; trading live sengaja dinonaktifkan"
+        ],
+        "outcome": "Log riset mencatat hasil negatif maupun positif: dalam satu siklus, tidak satu pun dari 168 kandidat strategi lolos pengujian. Tujuan lab ini adalah menyingkirkan ide lemah sejak awal, bukan menjanjikan keuntungan.",
+        "title": "Platform Riset & Sinyal Trading",
+        "summary": "Lab riset untuk menguji strategi trading dengan eksperimen yang direncanakan di awal, dan platform sinyal di atasnya. Tanpa trading live.",
+        "problem": "Kebanyakan strategi trading terlihat bagus hanya karena disesuaikan dengan data masa lalu. Untuk tahu apakah sebuah keunggulan itu nyata, dibutuhkan pengujian yang ketat dan bisa diulang.",
+        "built": "Pipeline riset yang mendefinisikan strategi dalam DSL kecil dan mengujinya terhadap kontrol nol, ditambah platform web khusus sinyal dengan dashboard dan lab admin.",
+        "role": "Riset, arsitektur, dan pengembangan.",
+        "tags": [
+            "Backtesting",
+            "Machine Learning",
+            "Kontrol Risiko"
+        ]
+    }
+}

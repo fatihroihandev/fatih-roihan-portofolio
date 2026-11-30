@@ -1,0 +1,68 @@
+{
+    "slug": "portfolio-website",
+    "order": 14,
+    "featured": false,
+    "category": "saas",
+    "kind": "personal",
+    "status": "live",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript (ES modules)",
+        "Node.js build scripts",
+        "Playwright",
+        "GitHub Pages"
+    ],
+    "links": {
+        "live": "https://fatihroihan.site/",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.sv3",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "This Portfolio Website",
+        "summary": "A production-grade, zero-bloat static web platform featuring instant dual-language switching, dynamic dark/light theme engine, and direct WhatsApp acquisition workflows.",
+        "problem": "A freelance portfolio needed to explain services clearly and make contact easy for Indonesian and international clients.",
+        "built": "A production-grade, zero-bloat static web platform featuring instant dual-language switching, dynamic dark/light theme engine, and direct WhatsApp acquisition workflows.",
+        "role": "Design, content structure, and development.",
+        "tags": [
+            "Zero-Bloat Performance",
+            "Dynamic Dark/Light Engine",
+            "Bilingual (ID/EN)"
+        ],
+        "features": [
+            "Bilingual pages (English and Indonesian) pre-rendered for search engines",
+            "Dark and light themes",
+            "Articles and portfolio generated from JSON content files",
+            "Hand-written motion layer: custom cursor, smooth scrolling and scroll reveals, with reduced-motion support",
+            "Structured data, sitemap with hreflang, and automated SEO checks on every build",
+            "No framework and no bundler"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Website Portofolio Ini",
+        "summary": "Platform web statis kelas produksi tanpa beban dependensi berlebih, dilengkapi pergantian instan dua bahasa, engine mode gelap/terang dinamis, dan alur akuisisi kontak langsung.",
+        "problem": "Portofolio freelance perlu menjelaskan layanan dengan jelas dan memudahkan klien Indonesia maupun internasional untuk menghubungi.",
+        "built": "Platform web statis kelas produksi tanpa beban dependensi berlebih, dilengkapi pergantian instan dua bahasa, engine mode gelap/terang dinamis, dan alur akuisisi kontak langsung.",
+        "role": "Desain, struktur konten, dan pengembangan.",
+        "tags": [
+            "Performa Ringan & Cepat",
+            "Engine Gelap/Terang Dinamis",
+            "Dua Bahasa (ID/EN)"
+        ],
+        "features": [
+            "Halaman dua bahasa (Inggris dan Indonesia) yang sudah dirender untuk mesin pencari",
+            "Tema gelap dan terang",
+            "Artikel dan portofolio dibuat otomatis dari file konten JSON",
+            "Lapisan animasi buatan sendiri: kursor kustom, smooth scroll, dan efek muncul saat scroll, dengan dukungan reduced motion",
+            "Structured data, sitemap dengan hreflang, dan pengecekan SEO otomatis di setiap build",
+            "Tanpa framework dan tanpa bundler"
+        ],
+        "outcome": ""
+    }
+}

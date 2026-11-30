@@ -5,6 +5,7 @@ on:
     branches: [ main, master ]
     paths:
       - 'content/articles/**'
+      - 'content/projects/**'
       - 'scripts/**'
       - 'assets/js/translations.js'
   workflow_dispatch:
@@ -32,7 +33,7 @@ jobs:
           git config user.name "roihan-ai-office-v2[bot]"
           git config user.email "roihan-ai-office-v2@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            git add .nojekyll index.html id/ articles/ sitemap.xml assets/
+            git add .nojekyll index.html id/ articles/ portfolio/ sitemap.xml assets/
             git commit -m "chore(seo): auto-build articles and sitemap"
             git push
           else

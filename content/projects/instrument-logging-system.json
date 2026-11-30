@@ -1,0 +1,65 @@
+{
+    "slug": "instrument-logging-system",
+    "order": 6,
+    "featured": false,
+    "category": "enterprise",
+    "kind": "enterprise",
+    "status": "",
+    "confidential": true,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "PHP 8",
+        "Yii2 Advanced",
+        "MySQL / MariaDB",
+        "PhpSpreadsheet",
+        "mPDF"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.systems",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "Instrument Logging System",
+        "summary": "A dedicated digital logging system to track instrument status, log calibration cycles, record usage history, and prevent downtime.",
+        "problem": "Laboratory and operational instruments required reliable usage logs, calibration tracking, and audit-ready maintenance records.",
+        "built": "A dedicated digital logging system to track instrument status, log calibration cycles, record usage history, and prevent downtime.",
+        "role": "System design and development.",
+        "tags": [
+            "Instrument Tracking",
+            "Calibration Logs",
+            "Audit Trail"
+        ],
+        "features": [
+            "Instrument logbook for analysis, washing, column changes and relocation",
+            "Verification records for detector, injector, pump and column",
+            "Master data for reagents, mobile phases, columns and active substances",
+            "Notifications and reopening of closed entries",
+            "Reports with Excel and PDF export"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Sistem Pencatatan Instrumen",
+        "summary": "Sistem pencatatan digital khusus untuk memantau status instrumen, mencatat siklus kalibrasi, riwayat penggunaan, dan mencegah downtime.",
+        "problem": "Instrumen operasional dan laboratorium membutuhkan pencatatan penggunaan yang andal, pelacakan kalibrasi, dan riwayat pemeliharaan siap audit.",
+        "built": "Sistem pencatatan digital khusus untuk memantau status instrumen, mencatat siklus kalibrasi, riwayat penggunaan, dan mencegah downtime.",
+        "role": "Desain sistem dan pengembangan.",
+        "tags": [
+            "Pelacakan Instrumen",
+            "Log Kalibrasi",
+            "Audit Trail"
+        ],
+        "features": [
+            "Logbook instrumen untuk analisis, pencucian, penggantian kolom, dan pemindahan",
+            "Catatan verifikasi detektor, injektor, pompa, dan kolom",
+            "Data master reagen, fase gerak, kolom, dan zat aktif",
+            "Notifikasi dan pembukaan ulang entri yang sudah ditutup",
+            "Laporan dengan ekspor Excel dan PDF"
+        ],
+        "outcome": ""
+    }
+}

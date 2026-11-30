@@ -12,11 +12,23 @@ const articleSlugs = existsSync("content/articles")
           .map((f) => JSON.parse(readFileSync(join("content/articles", f), "utf8")).slug)
     : [];
 
+const projectSlugs = existsSync("content/projects")
+    ? readdirSync("content/projects")
+          .filter((f) => f.endsWith(".json"))
+          .map((f) => JSON.parse(readFileSync(join("content/projects", f), "utf8")).slug)
+    : [];
+const bilingual = (path) => [
+    { file: `${path}index.html`, url: `${ORIGIN}/${path}`, lang: "en", enUrl: `${ORIGIN}/${path}`, idUrl: `${ORIGIN}/id/${path}` },
+    { file: `id/${path}index.html`, url: `${ORIGIN}/id/${path}`, lang: "id", enUrl: `${ORIGIN}/${path}`, idUrl: `${ORIGIN}/id/${path}` },
+];
+
 const pages = [
     { file: "index.html", url: `${ORIGIN}/`, lang: "en", enUrl: `${ORIGIN}/`, idUrl: `${ORIGIN}/id/` },
     { file: "id/index.html", url: `${ORIGIN}/id/`, lang: "id", enUrl: `${ORIGIN}/`, idUrl: `${ORIGIN}/id/` },
     { file: "articles/index.html", url: `${ORIGIN}/articles/`, lang: "en", enUrl: `${ORIGIN}/articles/`, idUrl: `${ORIGIN}/id/articles/` },
     { file: "id/articles/index.html", url: `${ORIGIN}/id/articles/`, lang: "id", enUrl: `${ORIGIN}/articles/`, idUrl: `${ORIGIN}/id/articles/` },
+    ...bilingual("portfolio/"),
+    ...projectSlugs.flatMap((slug) => bilingual(`portfolio/${slug}/`)),
     ...articleSlugs.flatMap((slug) => [
         {
             file: `articles/${slug}/index.html`,

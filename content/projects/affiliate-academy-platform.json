@@ -1,0 +1,68 @@
+{
+    "slug": "affiliate-academy-platform",
+    "order": 3,
+    "featured": true,
+    "category": "saas",
+    "kind": "saas",
+    "status": "in-development",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "React 18",
+        "Vite",
+        "Tailwind CSS",
+        "Supabase (Postgres, RLS, Edge Functions)",
+        "Playwright",
+        "Cloudflare Pages"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.saas",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "title": "Affiliate Academy Platform",
+        "summary": "An interactive educational SaaS and workspace platform (affiliateacademy.site) featuring 8 practical workspaces, curriculum modules, and tiered access management.",
+        "problem": "Affiliate marketers need an integrated digital workspace and structured interactive learning environment instead of scattered tools.",
+        "built": "An interactive educational SaaS and workspace platform (affiliateacademy.site) featuring 8 practical workspaces, curriculum modules, and tiered access management.",
+        "role": "Founder, system architecture, and development.",
+        "tags": [
+            "Interactive Workspaces",
+            "Multi-Tier Access",
+            "Cloud-Native SaaS"
+        ],
+        "features": [
+            "24-module curriculum and 8 practice projects with PDF export",
+            "8 interactive workspaces, including product research, content planning, and performance and experiment trackers",
+            "Free, Pro and Pro Plus tiers enforced in the app and the database",
+            "Payment links and payment webhooks, with multi-country support",
+            "Admin panel with manual access grants",
+            "Started as a static HTML course site and was rebuilt as a full web app"
+        ],
+        "outcome": ""
+    },
+    "id": {
+        "title": "Platform Affiliate Academy",
+        "summary": "Platform SaaS edukasi dan workspace interaktif (affiliateacademy.site) yang dilengkapi 8 ruang kerja praktik, kurikulum terstruktur, dan manajemen akses berjenjang.",
+        "problem": "Praktisi affiliate marketing membutuhkan ruang kerja digital terintegrasi dan lingkungan edukasi interaktif terstruktur, bukan alat yang terfragmentasi.",
+        "built": "Platform SaaS edukasi dan workspace interaktif (affiliateacademy.site) yang dilengkapi 8 ruang kerja praktik, kurikulum terstruktur, dan manajemen akses berjenjang.",
+        "role": "Founder, arsitektur sistem, dan pengembangan.",
+        "tags": [
+            "Workspace Interaktif",
+            "Akses Berjenjang",
+            "SaaS Cloud-Native"
+        ],
+        "features": [
+            "Kurikulum 24 modul dan 8 proyek latihan dengan ekspor PDF",
+            "8 workspace interaktif, termasuk riset produk, perencanaan konten, serta pelacak performa dan eksperimen",
+            "Paket Free, Pro, dan Pro Plus yang dibatasi di aplikasi dan database",
+            "Link pembayaran dan webhook pembayaran, dengan dukungan multi-negara",
+            "Panel admin dengan pemberian akses manual",
+            "Berawal dari situs kursus HTML statis, lalu dibangun ulang menjadi aplikasi web penuh"
+        ],
+        "outcome": ""
+    }
+}

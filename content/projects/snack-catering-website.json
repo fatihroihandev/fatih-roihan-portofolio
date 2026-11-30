@@ -1,0 +1,66 @@
+{
+    "slug": "snack-catering-website",
+    "order": 15,
+    "featured": false,
+    "category": "client",
+    "kind": "client",
+    "status": "",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "Astro",
+        "TypeScript",
+        "Tailwind CSS",
+        "Sanity"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.sv2",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Menu and snack-box catalogs with a page for every item",
+            "Cart that checks out straight to WhatsApp",
+            "Custom snack-box builder form",
+            "Catering, FAQ and service area pages",
+            "Simple PIN-protected admin page",
+            "Local business structured data, sitemap and robots.txt"
+        ],
+        "outcome": "",
+        "title": "Snack & Catering Ordering Website",
+        "summary": "A website for a traditional snack and catering business where customers browse the menu, build a snack box, and order through WhatsApp.",
+        "problem": "Customers asked for the menu and prices one by one over chat, and custom snack-box orders were easy to get wrong.",
+        "built": "A multi-page website with menu and snack-box catalogs, a cart that sends the order to WhatsApp, and local SEO for the service area.",
+        "role": "Design and development.",
+        "tags": [
+            "WhatsApp Ordering",
+            "Local SEO",
+            "Catalog"
+        ]
+    },
+    "id": {
+        "features": [
+            "Katalog menu dan snack box dengan halaman untuk setiap item",
+            "Keranjang yang langsung checkout ke WhatsApp",
+            "Formulir penyusun snack box custom",
+            "Halaman katering, FAQ, dan area layanan",
+            "Halaman admin sederhana dengan PIN",
+            "Structured data bisnis lokal, sitemap, dan robots.txt"
+        ],
+        "outcome": "",
+        "title": "Website Pemesanan Snack & Katering",
+        "summary": "Website untuk usaha kue tradisional dan katering, tempat pelanggan melihat menu, menyusun snack box, dan memesan lewat WhatsApp.",
+        "problem": "Pelanggan menanyakan menu dan harga satu per satu lewat chat, dan pesanan snack box custom mudah keliru.",
+        "built": "Website multi-halaman dengan katalog menu dan snack box, keranjang yang mengirim pesanan ke WhatsApp, dan SEO lokal untuk area layanan.",
+        "role": "Desain dan pengembangan.",
+        "tags": [
+            "Pesan via WhatsApp",
+            "SEO Lokal",
+            "Katalog"
+        ]
+    }
+}

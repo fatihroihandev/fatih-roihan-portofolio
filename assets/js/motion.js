@@ -210,6 +210,7 @@ function initReveal() {
         [".service, .project, .article-card, .faq__item, .stats > div, .trust__stat, .commitment, .audience", "stagger"],
         [".step", "sequence"],
         [".about__content > p, .about__content > .button, .section-header-row__action", 0.05],
+        [".case-block, .case-note, .case-cover, .projects__more", 0],
     ];
 
     const targets = [];

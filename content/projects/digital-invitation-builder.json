@@ -1,0 +1,71 @@
+{
+    "slug": "digital-invitation-builder",
+    "order": 9,
+    "featured": true,
+    "category": "saas",
+    "kind": "saas",
+    "status": "in-development",
+    "confidential": false,
+    "year": "",
+    "updatedAt": "2026-11-30",
+    "stack": [
+        "Next.js 14",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Better Auth",
+        "Cloudflare R2",
+        "pg-boss",
+        "Docker",
+        "Caddy"
+    ],
+    "links": {
+        "live": "",
+        "repo": ""
+    },
+    "whatsappMessage": "contact.whatsapp.saas",
+    "cover": null,
+    "gallery": [],
+    "en": {
+        "features": [
+            "Visual block editor with templates and presets",
+            "Public invitation pages with RSVP and guest wishes",
+            "Checkout, payment webhooks and an affiliate program",
+            "Media uploads to object storage",
+            "Admin panel and an editorial news section",
+            "Background jobs and scheduled tasks"
+        ],
+        "outcome": "",
+        "title": "No-Code Digital Invitation Builder",
+        "summary": "A SaaS where anyone can design a digital invitation or greeting page with a visual editor, share it, and collect RSVPs and wishes.",
+        "problem": "Making an attractive digital invitation usually means hiring a designer or settling for rigid templates, and guest RSVPs end up scattered across chats.",
+        "built": "A visual block editor with templates, public invitation pages with RSVP and guest wishes, and a checkout flow for paid plans.",
+        "role": "Product design, architecture and development.",
+        "tags": [
+            "Visual Editor",
+            "RSVP",
+            "Payments"
+        ]
+    },
+    "id": {
+        "features": [
+            "Editor blok visual dengan template dan preset",
+            "Halaman undangan publik dengan RSVP dan ucapan tamu",
+            "Checkout, webhook pembayaran, dan program afiliasi",
+            "Unggah media ke object storage",
+            "Panel admin dan bagian berita editorial",
+            "Pekerjaan latar belakang dan tugas terjadwal"
+        ],
+        "outcome": "",
+        "title": "Pembuat Undangan Digital Tanpa Coding",
+        "summary": "SaaS tempat siapa pun bisa mendesain undangan atau halaman ucapan digital dengan editor visual, membagikannya, dan mengumpulkan RSVP serta ucapan tamu.",
+        "problem": "Membuat undangan digital yang menarik biasanya harus menyewa desainer atau puas dengan template kaku, dan konfirmasi kehadiran tamu tercecer di berbagai chat.",
+        "built": "Editor blok visual dengan template, halaman undangan publik dengan RSVP dan ucapan tamu, serta alur checkout untuk paket berbayar.",
+        "role": "Desain produk, arsitektur, dan pengembangan.",
+        "tags": [
+            "Editor Visual",
+            "RSVP",
+            "Pembayaran"
+        ]
+    }
+}
