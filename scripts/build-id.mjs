@@ -7,7 +7,8 @@ import { CONFIG } from "../assets/js/config.js";
 import { withServicesCatalog } from "./structured-data.mjs";
 
 const root = new URL("../", import.meta.url);
-const source = readFileSync(new URL("index.html", root), "utf8");
+// Normalise line endings: a Windows checkout (core.autocrlf) gives CRLF, the generators write LF.
+const source = readFileSync(new URL("index.html", root), "utf8").replace(/\r\n/g, "\n");
 const escapeHtml = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const escapeAttr = (text) => escapeHtml(text).replace(/"/g, "&quot;");
 
