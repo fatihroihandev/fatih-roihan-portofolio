@@ -29,7 +29,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="id_ID">
     <meta property="article:published_time" content="2026-11-18">
-    <meta property="article:modified_time" content="2026-11-18">
+    <meta property="article:modified_time" content="2026-12-01">
     <meta name="twitter:card" content="summary_large_image">
 
     <script>
@@ -59,7 +59,7 @@
                 "height": 630
             },
             "datePublished": "2026-11-18",
-            "dateModified": "2026-11-18",
+            "dateModified": "2026-12-01",
             "inLanguage": "en",
             "author": {
                 "@type": "Person",
@@ -123,6 +123,22 @@
                     "acceptedAnswer": {
                         "@type": "Answer",
                         "text": "Start with the single biggest bottleneck—such as instrument logging, shift approval, or document tracking—and build a modular web system that solves that workflow cleanly."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Will staff have to stop using Excel completely?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. The web system becomes the official place to record and approve data, while authorized users can still export clean data to Excel for their own analysis."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How long should the old spreadsheet and new system run in parallel?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Long enough to cover at least one full reporting cycle for the process, so both outputs can be compared. The exact period depends on how often the process runs and how critical it is."
                     }
                 }
             ]
@@ -236,6 +252,29 @@
     <li>Real-time status dashboards for instrument calibration, regulatory registration, or temperature mapping.</li>
     <li>Exportable, audit-ready logs formatted directly to your compliance standards.</li>
 </ul>
+                    <h2 id="4-a-low-risk-migration-path">4. A Low-Risk Migration Path</h2>
+                    <p>Replacing a spreadsheet that people rely on every day should not be a single big switch. A phased approach keeps operations running while the new system earns the team's trust:</p>
+                    <ol>
+    <li>Map the current process: who fills in which columns, who checks them, and which reports are produced from them.</li>
+    <li>Clean and model the data: agree on required fields, valid values, and unique identifiers before anything is imported.</li>
+    <li>Pilot with one team or one process, and collect feedback from the people who actually enter the data.</li>
+    <li>Run the old file and the new system in parallel for a short, agreed period and compare the results.</li>
+    <li>Switch over, archive the old file as read-only, and keep the import scripts in case historical data needs to be re-checked.</li>
+</ol>
+                    <aside class="article-callout">
+    <div class="article-callout__title">Before You Migrate</div>
+    <p>Most migration problems come from inconsistent historical data, such as free-text dates, duplicate names, or merged cells. Cleaning these first is cheaper than fixing them inside the new system later.</p>
+</aside>
+                    <h2 id="5-custom-build-or-off-the-shelf-software">5. Custom Build or Off-the-Shelf Software?</h2>
+                    <p>A custom system is not always the right answer. Off-the-shelf software makes sense when your process is standard and the vendor's workflow already matches it. A custom web application makes more sense when:</p>
+                    <ul>
+    <li>Your approval steps, forms, or compliance records are specific to your company or industry.</li>
+    <li>Staff would need many workarounds to fit a generic tool, which recreates the spreadsheet problem in another form.</li>
+    <li>You need to integrate with existing internal systems, devices, or data that a packaged product cannot reach.</li>
+    <li>Per-user licensing would become expensive as more departments start using the system.</li>
+</ul>
+                    <h2 id="6-keep-what-spreadsheets-do-well">6. Keep What Spreadsheets Do Well</h2>
+                    <p>Moving to a web system does not mean banning Excel. Spreadsheets remain excellent for ad-hoc analysis and one-off calculations. A good internal platform becomes the single source of truth for records and approvals, and still lets authorized users export clean data to Excel when they need to explore it.</p>
                 </div>
 
                     <section class="article-faq" aria-labelledby="article-faq-title">
@@ -243,6 +282,8 @@
                         <div class="faq__list">
                             <details class="faq__item"><summary>Can we migrate existing historical data from Excel into a custom web application?</summary><p>Yes. Structured CSV or Excel records can be validated, cleaned, and imported into the new database so your historical logs remain intact.</p></details>
                             <details class="faq__item"><summary>How do we start scoping a custom internal tool?</summary><p>Start with the single biggest bottleneck—such as instrument logging, shift approval, or document tracking—and build a modular web system that solves that workflow cleanly.</p></details>
+                            <details class="faq__item"><summary>Will staff have to stop using Excel completely?</summary><p>No. The web system becomes the official place to record and approve data, while authorized users can still export clean data to Excel for their own analysis.</p></details>
+                            <details class="faq__item"><summary>How long should the old spreadsheet and new system run in parallel?</summary><p>Long enough to cover at least one full reporting cycle for the process, so both outputs can be compared. The exact period depends on how often the process runs and how critical it is.</p></details>
                         </div>
                     </section>
                 <aside class="article-cta-box" aria-labelledby="article-cta-heading">
@@ -262,6 +303,9 @@
                         <li><a href="#1-four-signs-your-operations-have-outgrown-spreadsheets">1. Four Signs Your Operations Have Outgrown Spreadsheets</a></li>
                         <li><a href="#2-start-from-the-real-workflow-not-a-bloated-erp">2. Start From the Real Workflow, Not a Bloated ERP</a></li>
                         <li><a href="#3-what-a-purpose-built-internal-web-platform-delivers">3. What a Purpose-Built Internal Web Platform Delivers</a></li>
+                        <li><a href="#4-a-low-risk-migration-path">4. A Low-Risk Migration Path</a></li>
+                        <li><a href="#5-custom-build-or-off-the-shelf-software">5. Custom Build or Off-the-Shelf Software?</a></li>
+                        <li><a href="#6-keep-what-spreadsheets-do-well">6. Keep What Spreadsheets Do Well</a></li>
                     </ul>
                 </div>
                 <div class="sidebar-card">
