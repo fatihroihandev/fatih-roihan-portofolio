@@ -1,7 +1,7 @@
 {
     "slug": "spreadsheets-to-custom-enterprise-web-systems",
     "publishedAt": "2026-11-18",
-    "updatedAt": "2026-11-18",
+    "updatedAt": "2026-12-01",
     "category": "enterprise-systems",
     "readingTimeMinutes": 6,
     "cover": {
@@ -22,7 +22,12 @@
         "description": "Discover the operational signs that your team has outgrown spreadsheets and how custom internal web applications improve compliance, speed, and auditability.",
         "excerpt": "Spreadsheets are great for starting out, but as multi-step approvals, audit trails, and shift handovers grow, custom internal web systems become essential.",
         "categoryLabel": "Enterprise Systems",
-        "keywords": ["custom business systems", "internal enterprise tools", "workflow automation", "spreadsheet replacement"],
+        "keywords": [
+            "custom business systems",
+            "internal enterprise tools",
+            "workflow automation",
+            "spreadsheet replacement"
+        ],
         "ctaMessage": "Hi Fatih, I read your article on replacing spreadsheets with custom web systems and would like to discuss an internal tool for our operations.",
         "blocks": [
             {
@@ -79,6 +84,54 @@
                     "Real-time status dashboards for instrument calibration, regulatory registration, or temperature mapping.",
                     "Exportable, audit-ready logs formatted directly to your compliance standards."
                 ]
+            },
+            {
+                "type": "h2",
+                "text": "4. A Low-Risk Migration Path"
+            },
+            {
+                "type": "p",
+                "text": "Replacing a spreadsheet that people rely on every day should not be a single big switch. A phased approach keeps operations running while the new system earns the team's trust:"
+            },
+            {
+                "type": "ol",
+                "items": [
+                    "Map the current process: who fills in which columns, who checks them, and which reports are produced from them.",
+                    "Clean and model the data: agree on required fields, valid values, and unique identifiers before anything is imported.",
+                    "Pilot with one team or one process, and collect feedback from the people who actually enter the data.",
+                    "Run the old file and the new system in parallel for a short, agreed period and compare the results.",
+                    "Switch over, archive the old file as read-only, and keep the import scripts in case historical data needs to be re-checked."
+                ]
+            },
+            {
+                "type": "callout",
+                "title": "Before You Migrate",
+                "text": "Most migration problems come from inconsistent historical data, such as free-text dates, duplicate names, or merged cells. Cleaning these first is cheaper than fixing them inside the new system later."
+            },
+            {
+                "type": "h2",
+                "text": "5. Custom Build or Off-the-Shelf Software?"
+            },
+            {
+                "type": "p",
+                "text": "A custom system is not always the right answer. Off-the-shelf software makes sense when your process is standard and the vendor's workflow already matches it. A custom web application makes more sense when:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Your approval steps, forms, or compliance records are specific to your company or industry.",
+                    "Staff would need many workarounds to fit a generic tool, which recreates the spreadsheet problem in another form.",
+                    "You need to integrate with existing internal systems, devices, or data that a packaged product cannot reach.",
+                    "Per-user licensing would become expensive as more departments start using the system."
+                ]
+            },
+            {
+                "type": "h2",
+                "text": "6. Keep What Spreadsheets Do Well"
+            },
+            {
+                "type": "p",
+                "text": "Moving to a web system does not mean banning Excel. Spreadsheets remain excellent for ad-hoc analysis and one-off calculations. A good internal platform becomes the single source of truth for records and approvals, and still lets authorized users export clean data to Excel when they need to explore it."
             }
         ],
         "faq": [
@@ -89,6 +142,14 @@
             {
                 "q": "How do we start scoping a custom internal tool?",
                 "a": "Start with the single biggest bottleneck—such as instrument logging, shift approval, or document tracking—and build a modular web system that solves that workflow cleanly."
+            },
+            {
+                "q": "Will staff have to stop using Excel completely?",
+                "a": "No. The web system becomes the official place to record and approve data, while authorized users can still export clean data to Excel for their own analysis."
+            },
+            {
+                "q": "How long should the old spreadsheet and new system run in parallel?",
+                "a": "Long enough to cover at least one full reporting cycle for the process, so both outputs can be compared. The exact period depends on how often the process runs and how critical it is."
             }
         ]
     },
@@ -97,7 +158,12 @@
         "description": "Kenali tanda operasional saat tim Anda perlu beralih dari spreadsheet ke aplikasi web internal kustom demi kepatuhan audit, kecepatan, dan akurasi data.",
         "excerpt": "Spreadsheet sangat membantu di awal, namun saat persetujuan berjenjang, audit trail, dan operasional 24/7 berkembang, sistem web kustom menjadi keharusan.",
         "categoryLabel": "Sistem Enterprise",
-        "keywords": ["sistem web kustom", "aplikasi internal perusahaan", "otomasi alur kerja", "digitalisasi operasional"],
+        "keywords": [
+            "sistem web kustom",
+            "aplikasi internal perusahaan",
+            "otomasi alur kerja",
+            "digitalisasi operasional"
+        ],
         "ctaMessage": "Halo Fatih, saya membaca artikel Anda tentang peralihan dari spreadsheet ke sistem web kustom dan ingin mendiskusikan aplikasi internal untuk operasional kami.",
         "blocks": [
             {
@@ -154,6 +220,54 @@
                     "Dashboard pemantauan real-time untuk kalibrasi instrumen, registrasi produk, hingga suhu gudang.",
                     "Laporan siap cetak dan jejak audit yang langsung sesuai dengan format standar kepatuhan."
                 ]
+            },
+            {
+                "type": "h2",
+                "text": "4. Jalur Migrasi dengan Risiko Rendah"
+            },
+            {
+                "type": "p",
+                "text": "Mengganti spreadsheet yang dipakai setiap hari sebaiknya tidak dilakukan dalam satu kali peralihan besar. Pendekatan bertahap menjaga operasional tetap berjalan sambil membangun kepercayaan tim terhadap sistem baru:"
+            },
+            {
+                "type": "ol",
+                "items": [
+                    "Petakan proses saat ini: siapa mengisi kolom apa, siapa yang memeriksa, dan laporan apa saja yang dihasilkan.",
+                    "Rapikan dan modelkan data: sepakati kolom wajib, nilai yang valid, dan kode unik sebelum data diimpor.",
+                    "Uji coba dengan satu tim atau satu proses, lalu kumpulkan masukan dari orang yang benar-benar menginput data.",
+                    "Jalankan file lama dan sistem baru secara paralel dalam periode singkat yang disepakati, lalu bandingkan hasilnya.",
+                    "Lakukan peralihan, arsipkan file lama dalam mode baca saja, dan simpan skrip impor jika data historis perlu diperiksa ulang."
+                ]
+            },
+            {
+                "type": "callout",
+                "title": "Sebelum Migrasi",
+                "text": "Sebagian besar masalah migrasi berasal dari data historis yang tidak konsisten, seperti tanggal berformat teks bebas, nama ganda, atau sel yang digabung. Merapikannya lebih dulu jauh lebih murah daripada memperbaikinya di dalam sistem baru."
+            },
+            {
+                "type": "h2",
+                "text": "5. Bangun Sistem Kustom atau Pakai Software Jadi?"
+            },
+            {
+                "type": "p",
+                "text": "Sistem kustom tidak selalu menjadi jawaban yang tepat. Software jadi cocok jika proses Anda standar dan alur kerja vendor sudah sesuai. Aplikasi web kustom lebih masuk akal ketika:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Tahapan persetujuan, formulir, atau catatan kepatuhan Anda spesifik untuk perusahaan atau industri Anda.",
+                    "Staf harus memakai banyak cara akal-akalan agar cocok dengan software umum, yang akhirnya mengulang masalah spreadsheet dalam bentuk lain.",
+                    "Anda perlu terhubung dengan sistem internal, perangkat, atau data yang tidak bisa dijangkau produk paket.",
+                    "Biaya lisensi per pengguna akan membengkak saat semakin banyak divisi ikut memakai sistem."
+                ]
+            },
+            {
+                "type": "h2",
+                "text": "6. Pertahankan Kelebihan Spreadsheet"
+            },
+            {
+                "type": "p",
+                "text": "Beralih ke sistem web bukan berarti melarang Excel. Spreadsheet tetap sangat baik untuk analisis cepat dan perhitungan sekali pakai. Platform internal yang baik menjadi satu sumber data resmi untuk catatan dan persetujuan, sekaligus tetap memungkinkan pengguna berwenang mengekspor data yang rapi ke Excel saat perlu dianalisis."
             }
         ],
         "faq": [
@@ -164,6 +278,14 @@
             {
                 "q": "Bagaimana cara memulai pembuatan aplikasi web internal tanpa mengganggu operasional?",
                 "a": "Mulai dari satu alur kerja yang paling sering mengalami hambatan—misalnya pencatatan instrumen, persetujuan cuti/shift, atau pelacakan dokumen—lalu kembangkan secara modular."
+            },
+            {
+                "q": "Apakah staf harus berhenti memakai Excel sepenuhnya?",
+                "a": "Tidak. Sistem web menjadi tempat resmi untuk mencatat dan menyetujui data, sementara pengguna berwenang tetap bisa mengekspor data yang rapi ke Excel untuk analisis mereka sendiri."
+            },
+            {
+                "q": "Berapa lama file lama dan sistem baru perlu berjalan paralel?",
+                "a": "Cukup lama untuk mencakup minimal satu siklus pelaporan penuh dari proses tersebut, agar hasil keduanya bisa dibandingkan. Lamanya tergantung seberapa sering proses berjalan dan seberapa kritis prosesnya."
             }
         ]
     }
