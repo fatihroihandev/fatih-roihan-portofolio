@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" data-static-lang="en" data-alt-url_id="../../id/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/" data-title_en="Modernize Legacy Systems to Cloud Without Downtime | Fatih Roihan">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Modernize Legacy Systems to Cloud Without Downtime | Fatih Roihan</title>
+    <meta name="description" content="Learn how to modernize legacy systems to the cloud without downtime using cloud database migration, code refactoring, and the Strangler Fig Pattern.">
+    <meta name="author" content="Fatih Roihan">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#07070A">
+
+    <link rel="canonical" href="https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/">
+    <link rel="alternate" hreflang="en" href="https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/">
+    <link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/">
+    <link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/">
+
+    <link rel="icon" type="image/png" href="../../assets/images/favicon-besar.png">
+
+    <meta property="og:title" content="Modernize Legacy Systems to Cloud Without Downtime | Fatih Roihan">
+    <meta property="og:description" content="Learn how to modernize legacy systems to the cloud without downtime using cloud database migration, code refactoring, and the Strangler Fig Pattern.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Fatih Roihan">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="id_ID">
+    <meta property="article:published_time" content="2026-12-04">
+    <meta property="article:modified_time" content="2026-12-04">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('fr-theme');
+                var theme = stored === 'light' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', theme);
+                document.documentElement.classList.add('js');
+            } catch (e) {}
+        })();
+    </script>
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "@id": "https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/#article",
+            "headline": "Modernize Legacy Systems to Cloud Without Downtime",
+            "description": "Learn how to modernize legacy systems to the cloud without downtime using cloud database migration, code refactoring, and the Strangler Fig Pattern.",
+            "image": {
+                "@type": "ImageObject",
+                "url": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=1200&q=80",
+                "width": 1200,
+                "height": 630
+            },
+            "datePublished": "2026-12-04",
+            "dateModified": "2026-12-04",
+            "inLanguage": "en",
+            "author": {
+                "@type": "Person",
+                "@id": "https://fatihroihan.site/#person",
+                "name": "Fatih Roihan",
+                "url": "https://fatihroihan.site/",
+                "jobTitle": "Freelance Website Developer",
+                "sameAs": [
+                    "https://www.linkedin.com/in/fatih-roihan-909173308",
+                    "https://github.com/fatihroihandev"
+                ]
+            },
+            "publisher": {
+                "@type": "Person",
+                "@id": "https://fatihroihan.site/#person",
+                "name": "Fatih Roihan"
+            },
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/"
+            },
+            "keywords": "modernisasi sistem legacy, Pengembangan Website & Sistem Web Bisnis Kustom"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://fatihroihan.site/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Articles",
+                    "item": "https://fatihroihan.site/articles/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Modernize Legacy Systems to Cloud Without Downtime",
+                    "item": "https://fatihroihan.site/articles/modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step/"
+                }
+            ]
+        }
+    ]
+}
+    </script>
+
+    <link rel="preload" href="../../assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" href="../../assets/css/reset.css">
+    <link rel="stylesheet" href="../../assets/css/variables.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../" class="navbar__logo">Fatih Roihan</a>
+
+            <div id="primary-navigation" class="navbar__menu">
+                <ul class="navbar__links">
+                    <li><a href="../../#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="../../portfolio/" data-i18n="nav.work">Portfolio</a></li>
+                    <li><a href="../../#process" data-i18n="nav.process">Process</a></li>
+                    <li><a href="../../#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="../../articles/" data-i18n="nav.articles">Articles</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar__actions">
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="lang-switch__option" data-lang-option="id" aria-pressed="false" lang="id">ID</button>
+                    <button type="button" class="lang-switch__option" data-lang-option="en" aria-pressed="true" lang="en">EN</button>
+                </div>
+
+                <button type="button" class="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+                    <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+
+                <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project."
+                    class="button button--primary navbar__cta" data-contact="whatsapp" data-i18n="nav.cta"
+                    data-track="whatsapp_click" data-track-location="navbar" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+
+                <button class="navbar__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                    aria-controls="primary-navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <header class="article-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../">Home</a>
+                    <span class="breadcrumb__sep">/</span>
+                    <a href="../">Articles</a>
+                    <span class="breadcrumb__sep">/</span>
+                    <span aria-current="page">Modernize Legacy Systems to Cloud Without Downtime</span>
+                </nav>
+                <div class="article-header">
+                    <div class="article-header__meta">
+                        <span class="project__kind">Pengembangan Website &amp; Sistem Web Bisnis Kustom</span>
+                        <time datetime="2026-12-04">Dec 4, 2026</time>
+                        <span>·</span>
+                        <span>7 min read</span>
+                    </div>
+                    <h1 class="article-header__title">Modernize Legacy Systems to Cloud Without Downtime</h1>
+                    <p class="article-header__desc">Learn how to modernize legacy systems to the cloud without downtime using cloud database migration, code refactoring, and the Strangler Fig Pattern.</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="container article-layout">
+            <article class="article-main">
+                <figure class="article-cover">
+                    <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 980px) 100vw, 860px" width="1200" height="630" fetchpriority="high" decoding="async" alt="Proses modernisasi sistem legacy dan migrasi database cloud tanpa downtime">
+                    <figcaption>Strategi bertahap untuk re-architecture aplikasi monolitik ke infrastruktur cloud modern.</figcaption>
+                </figure>
+
+                <div class="article-prose">
+                    <p>Maintaining old physical servers prone to failure is no longer just a technical efficiency issue, but a comprehensive business risk. Many IT teams postpone legacy system modernization projects due to the fear of total failure, such as system outages during peak hours or financial transaction data corruption. In reality, updating software architecture does not always mean shutting down old servers for days.</p>
+                    <figure class="article-figure">
+    <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 980px) 100vw, 760px" width="1000" height="600" loading="lazy" decoding="async" alt="Legacy system modernization and cloud database migration process without downtime">
+    <figcaption>Step-by-step strategy for re-architecting monolithic applications to modern cloud infrastructure.</figcaption>
+</figure>
+                    <p>The process of moving legacy systems to cloud-based infrastructure can be done smoothly without halting daily operational transactions. According to Google Cloud publications, restructuring old systems to cloud platforms allows organizations to shift capital expenditure (CapEx) allocations into flexible operational expenses (OpEx), while simultaneously reducing accumulated technical debt.</p>
+                    <p>This practical guide discusses step-by-step how to transform monolithic application architecture into a resilient cloud infrastructure with zero downtime principles.</p>
+                    <h2 id="final-results-and-modernization-preparation">Final Results and Modernization Preparation</h2>
+                    <p>Before starting to rewrite lines of code or move servers, you need to agree on the success benchmarks for this project. The final results you will achieve through this workflow include:</p>
+                    <ul>
+    <li>Full zero downtime target during both data migration and application traffic redirection processes.</li>
+    <li>Modern application architecture isolated in independent modules (microservices or modular monolith-based).</li>
+    <li>Reduction in user access latency levels and automated scalability capabilities during traffic spike loads.</li>
+    <li>Efficient, transparent, and easily monitored infrastructure cost structures.</li>
+</ul>
+                    <h3 id="required-tools-and-technical-prerequisites">Required Tools and Technical Prerequisites</h3>
+                    <p>Executing a migration workflow without service interruptions requires the following combination of tools and system foundations:</p>
+                    <ul>
+    <li>API Gateway / Reverse Proxy: Kong, Nginx, or AWS API Gateway to dynamically manage traffic routing.</li>
+    <li>Change Data Capture (CDC) Tool: Debezium or AWS Database Migration Service (DMS) for real-time data synchronization.</li>
+    <li>Feature Flag Engine: LaunchDarkly or Unleash to instantly enable or disable new features without re-deploying.</li>
+    <li>Message Broker: Apache Kafka or RabbitMQ to handle asynchronous data synchronization mechanisms.</li>
+    <li>Infrastructure as Code (IaC): Terraform or OpenTofu to build neatly replicated cloud infrastructure.</li>
+</ul>
+                    <h2 id="application-migration-strategy-comparison">Application Migration Strategy Comparison</h2>
+                    <p>Every legacy system has a different level of complexity. The following table summarizes migration strategy options based on risk level and impact on business operations:</p>
+                    <h2 id="step-by-step-legacy-system-modernization-without-downtime">Step-by-Step Legacy System Modernization Without Downtime</h2>
+                    <p>The best modernization process is done incrementally, rather than a high-risk big bang deployment all at once.</p>
+                    <ol>
+    <li>Step 1: Code Audit and Business Domain Mapping. The initial process in application re-architecture is understanding inter-module dependencies in the old monolithic code. Map using the Domain-Driven Design (DDD) approach to identify existing business module boundaries. Choose modules with the lowest dependency level but providing real functional value as a pilot project. When designing infrastructure structures for custom projects in the Fatih Roihan ecosystem or your enterprise systems, initial focus should be prioritized on modules that are safe to isolate, such as notification or catalog modules, rather than core accounting modules.</li>
+    <li>Step 2: Installing an API Gateway as a Facade. Before separating services, install an API Gateway in front of your legacy application. All requests from web users and mobile apps must pass through this Gateway layer. The Gateway acts as a data traffic director. At this stage, 100% of traffic is still positioned to flow to the legacy system. However, your infrastructure is now ready to route traffic to new cloud modules at any time without requiring updates on the client app side.</li>
+    <li>Step 3: Cloud Database Migration Using the CDC Method. The biggest challenge in legacy application migration is maintaining database consistency. Performing cloud database migration without stopping transactions requires a Change Data Capture (CDC) approach. Use CDC tools like Debezium to read transaction logs from the legacy database in real-time and stream them to the new cloud database. With this method, old and new databases remain continuously synchronized without needing to shut down user write access at all.</li>
+    <li>Step 4: Legacy Code Refactoring Using the Strangler Pattern. Once the database is perfectly replicated, begin the legacy code refactoring workflow. Build new modules on managed cloud platforms specifically for the mapped business domains. Apply the Strangler Fig Pattern: new functionality is built separately in the cloud, then the API Gateway is configured to divert a small portion of traffic (e.g., 5%) to the new module. Over time, traffic allocation is gradually increased until the old system no longer receives requests for that domain.</li>
+    <li>Step 5: Canary Deployment and Decommissioning Legacy Systems. Monitor performance indicators (APM, error rate, and p99 latency) as gradual traffic redirection takes place. If data anomalies or error spikes are found in the new code, the API Gateway can be instantly rolled back to the old system in milliseconds. After the new module runs stably with 100% traffic load for several weeks, you can decommission the related legacy module. Repeat this workflow for other modules until the entire monolithic architecture is successfully and fully updated to the cloud.</li>
+</ol>
+                    <h2 id="troubleshooting-common-issues-during-migration">Troubleshooting Common Issues During Migration</h2>
+                    <p>In field practices, technical hurdles often arise in data transaction areas and status consistency. Here is how to resolve these common hurdles:</p>
+                    <h3 id="1-data-discrepancy-issues">1. Data Discrepancy Issues</h3>
+                    <p>Symptom: The number of data rows or total balances between the legacy database and cloud database do not match after a few days of replication running.</p>
+                    <p>Solution: Run automated data reconciliation scripts periodically (cron jobs) to compare checksum values between databases. If discrepancies are found, the script will publish a recovery event to the message broker to update data via eventual consistency.</p>
+                    <h3 id="2-latency-spikes-on-api-gateway">2. Latency Spikes on API Gateway</h3>
+                    <p>Symptom: Users experience response delays when the API Gateway forwards traffic between the old data center and the cloud VPC.</p>
+                    <p>Solution: Utilize dedicated private connection paths like AWS Direct Connect or Google Cloud Interconnect to connect local data centers with cloud VPCs. This step prevents inter-system data traffic from traversing unstable public internet routes.</p>
+                    <h3 id="3-circular-dependency-in-legacy-code">3. Circular Dependency in Legacy Code</h3>
+                    <p>Symptom: Module A cannot be moved to the cloud because it requires direct function calls from Module B which is still on the old server.</p>
+                    <p>Solution: Change synchronous communication patterns into event-driven architecture. Publish events via Kafka when status in Module B changes, then let Module A listen to those messages asynchronously.</p>
+                    <h2 id="faq-regarding-legacy-system-modernization">FAQ Regarding Legacy System Modernization</h2>
+                    <h3 id="what-is-the-main-difference-between-lift-and-shift-and-refactoring">What is the main difference between Lift and Shift and Refactoring?</h3>
+                    <p>Lift and Shift moves servers or applications to the cloud without changing their code structure or architecture. Meanwhile, refactoring reorganizes internal code structures and architectures to optimally leverage native cloud features like auto-scaling and managed databases.</p>
+                    <h3 id="why-is-the-strangler-pattern-recommended-to-avoid-downtime">Why is the Strangler Pattern recommended to avoid downtime?</h3>
+                    <p>The Strangler Pattern breaks down monolithic systems gradually per small module. Traffic redirection is done slowly using an API Gateway. If bugs occur in the new code, traffic can be instantly reverted to the old code without crashing the entire application service.</p>
+                    <h3 id="how-long-does-it-take-to-modernize-a-business-legacy-system">How long does it take to modernize a business legacy system?</h3>
+                    <p>Project duration varies depending on codebase complexity and data dependencies. Medium-scale projects generally take 3 to 9 months. The key to success is dividing feature delivery targets incrementally in each processing cycle.</p>
+                    <h3 id="how-to-ensure-data-security-during-cloud-database-migration">How to ensure data security during cloud database migration?</h3>
+                    <p>Use data encryption in transit (TLS 1.3) and data encryption at rest (AES-256 on cloud storage). Restrict network access only between allowed subnets using strict firewall rules, and enable audit trail logging on all data migration activities.</p>
+                </div>
+
+                <aside class="article-cta-box" aria-labelledby="article-cta-heading">
+                    <p class="eyebrow">Project Consultation</p>
+                    <h2 id="article-cta-heading">Need a website or custom system like this?</h2>
+                    <p>Discuss your website or internal system goals directly on WhatsApp. No complex technical brief required.</p>
+                    <div>
+                        <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project." class="button button--primary" data-track="whatsapp_click" data-track-location="article-modernisasi-sistem-legacy-ke-cloud-tanpa-downtime-panduan-step-by-step" target="_blank" rel="noopener noreferrer">Discuss Your Project on WhatsApp</a>
+                    </div>
+                </aside>
+            </article>
+
+            <aside class="article-sidebar" aria-label="Table of contents & author">
+                <div class="sidebar-card">
+                    <h2 class="sidebar-card__title">On This Page</h2>
+                    <ul class="toc-list">
+                        <li><a href="#final-results-and-modernization-preparation">Final Results and Modernization Preparation</a></li>
+                        <li><a href="#application-migration-strategy-comparison">Application Migration Strategy Comparison</a></li>
+                        <li><a href="#step-by-step-legacy-system-modernization-without-downtime">Step-by-Step Legacy System Modernization Without Downtime</a></li>
+                        <li><a href="#troubleshooting-common-issues-during-migration">Troubleshooting Common Issues During Migration</a></li>
+                        <li><a href="#faq-regarding-legacy-system-modernization">FAQ Regarding Legacy System Modernization</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-card">
+                    <h2 class="sidebar-card__title">Written By</h2>
+                    <p><strong>Fatih Roihan</strong> — Freelance website developer & digital solutions engineer building high-performance websites and custom business systems.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project." class="text-link" data-track="whatsapp_click" data-track-location="article-sidebar" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <section class="section section--tint" aria-labelledby="related-articles-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="eyebrow">Further Reading</p>
+                    <h2 id="related-articles-title" class="section-title">More Articles &amp; <span>Insights.</span></h2>
+                </header>
+                <div class="articles-grid">
+                    <article class="article-card" data-category="web-strategy">
+                        <a href="../../articles/pengembangan-aplikasi-web-enterprise-panduan-sistem-biaya/" class="article-card__media">
+                            <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 720px) 100vw, (max-width: 1180px) 50vw, 420px" width="1200" height="630" loading="lazy" decoding="async"
+                                alt="Diagram arsitektur pengembangan aplikasi web enterprise untuk bisnis berskala besar" class="article-card__img">
+                        </a>
+                        <div class="article-card__body">
+                            <div class="article-card__meta">
+                                <span class="project__kind">Pengembangan Website &amp; Sistem Web Bisnis Kustom</span>
+                                <time datetime="2026-12-03">Dec 3, 2026</time>
+                                <span>·</span>
+                                <span>11 min read</span>
+                            </div>
+                            <h3 class="article-card__title">
+                                <a href="../../articles/pengembangan-aplikasi-web-enterprise-panduan-sistem-biaya/">Enterprise Web App Development: Systems &amp; Cost Guide</a>
+                            </h3>
+                            <p class="article-card__excerpt">Discover the complete guide to enterprise web application development, covering system architecture, security, scalability, and cost estimates for your business.</p>
+                            <div class="article-card__footer">
+                                <a href="../../articles/pengembangan-aplikasi-web-enterprise-panduan-sistem-biaya/" class="text-link">Read Article</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="article-card" data-category="enterprise-systems">
+                        <a href="../../articles/spreadsheets-to-custom-enterprise-web-systems/" class="article-card__media">
+                            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 720px) 100vw, (max-width: 1180px) 50vw, 420px" width="1200" height="630" loading="lazy" decoding="async"
+                                alt="Operational data dashboard and structured workflow interface on desktop monitor" class="article-card__img">
+                        </a>
+                        <div class="article-card__body">
+                            <div class="article-card__meta">
+                                <span class="project__kind">Enterprise Systems</span>
+                                <time datetime="2026-11-18">Nov 18, 2026</time>
+                                <span>·</span>
+                                <span>6 min read</span>
+                            </div>
+                            <h3 class="article-card__title">
+                                <a href="../../articles/spreadsheets-to-custom-enterprise-web-systems/">When to Replace Spreadsheets with Custom Web Systems</a>
+                            </h3>
+                            <p class="article-card__excerpt">Spreadsheets are great for starting out, but as multi-step approvals, audit trails, and shift handovers grow, custom internal web systems become essential.</p>
+                            <div class="article-card__footer">
+                                <a href="../../articles/spreadsheets-to-custom-enterprise-web-systems/" class="text-link">Read Article</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__brand">
+                <a href="../../" class="navbar__logo">Fatih Roihan</a>
+                <p data-i18n="footer.desc">Freelance web developer building websites, business systems, and digital products for clients in Indonesia and worldwide.</p>
+            </div>
+
+            <nav class="site-footer__col" aria-label="Navigate">
+                <h2 class="site-footer__heading" data-i18n="footer.nav">Navigate</h2>
+                <ul>
+                    <li><a href="../../#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="../../portfolio/" data-i18n="nav.work">Portfolio</a></li>
+                    <li><a href="../../#process" data-i18n="nav.process">Process</a></li>
+                    <li><a href="../../#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="../../articles/" data-i18n="nav.articles">Articles</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-footer__col">
+                <h2 class="site-footer__heading" data-i18n="footer.contact">Contact</h2>
+                <ul>
+                    <li><a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project."
+                            data-contact="whatsapp" data-track="whatsapp_click" data-track-location="footer" target="_blank" rel="noopener noreferrer" data-i18n="footer.whatsapp">WhatsApp</a></li>
+                    <li><a href="mailto:roihandev99@gmail.com?subject=Website%20project%20inquiry&amp;body=Hi%20Fatih%2C%0A%0AI'd%20like%20to%20discuss%20a%20website%20project.%0A%0ABusiness%20%2F%20brand%3A%0AWhat%20I%20need%3A%0ATarget%20timeline%20(optional)%3A%0A" data-contact="email" data-track="email_click" data-track-location="footer" data-i18n="footer.email">Email</a></li>
+                    <li><a href="https://www.linkedin.com/in/fatih-roihan-909173308" data-track="linkedin_click" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/fatihroihandev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container site-footer__bottom">
+            <p>&copy; <span id="current-year">2026</span> Fatih Roihan. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <script type="module" src="../../assets/js/main.js"></script>
+</body>
+
+</html>
