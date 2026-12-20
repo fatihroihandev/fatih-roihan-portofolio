@@ -16,14 +16,14 @@
     </url>
     <url>
         <loc>https://fatihroihan.site/articles/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://fatihroihan.site/articles/"/>
         <xhtml:link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/articles/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/articles/"/>
     </url>
     <url>
         <loc>https://fatihroihan.site/id/articles/</loc>
-        <lastmod>2026-12-19</lastmod>
+        <lastmod>2026-12-20</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://fatihroihan.site/articles/"/>
         <xhtml:link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/articles/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/articles/"/>
@@ -265,6 +265,20 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://fatihroihan.site/portfolio/technology-brand-website/"/>
         <xhtml:link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/portfolio/technology-brand-website/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/portfolio/technology-brand-website/"/>
+    </url>
+    <url>
+        <loc>https://fatihroihan.site/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fatihroihan.site/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/"/>
+    </url>
+    <url>
+        <loc>https://fatihroihan.site/id/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/</loc>
+        <lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fatihroihan.site/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/"/>
+        <xhtml:link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/articles/arsitektur-backend-scalable-5-pola-tahan-lonjakan-trafik/"/>
     </url>
     <url>
         <loc>https://fatihroihan.site/articles/apa-itu-technical-debt-panduan-lengkap-cara-mengatasinya/</loc>
