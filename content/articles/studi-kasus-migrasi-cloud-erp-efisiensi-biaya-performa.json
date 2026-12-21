@@ -1,0 +1,397 @@
+{
+    "slug": "studi-kasus-migrasi-cloud-erp-efisiensi-biaya-performa",
+    "publishedAt": "2026-12-21",
+    "updatedAt": "2026-12-21",
+    "category": "web-strategy",
+    "cover": {
+        "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+        "width": 1200,
+        "height": 630,
+        "alt": {
+            "en": "Diagram alur studi kasus migrasi cloud sistem ERP manufaktur dari server lokal ke cloud",
+            "id": "Diagram alur studi kasus migrasi cloud sistem ERP manufaktur dari server lokal ke cloud"
+        },
+        "caption": {
+            "en": "Ilustrasi arsitektur transisi migrasi server lokal menuju lingkungan cloud modern untuk sistem bisnis manufaktur.",
+            "id": "Ilustrasi arsitektur transisi migrasi server lokal menuju lingkungan cloud modern untuk sistem bisnis manufaktur."
+        }
+    },
+    "en": {
+        "title": "Cloud ERP Migration Case Study: Cost & Performance",
+        "description": "Explore this cloud ERP migration case study: technical steps, 35% cost efficiency, speed boost, and how to calculate IT investment ROI.",
+        "excerpt": "Discover how a manufacturing company successfully transitioned its ERP system from local servers to the cloud, reducing costs and boosting performance.",
+        "categoryLabel": "Pengembangan Website & Sistem Web Bisnis Kustom",
+        "keywords": [
+            "studi kasus migrasi cloud",
+            "Pengembangan Website & Sistem Web Bisnis Kustom"
+        ],
+        "blocks": [
+            {
+                "type": "p",
+                "text": "Running core business systems on aging local servers often becomes a ticking time bomb for operational smoothness. Through this cloud migration case study, you can see a concrete picture of how a manufacturing company escaped the trap of slow physical servers, reduced maintenance costs, and built a resilient infrastructure foundation."
+            },
+            {
+                "type": "image",
+                "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Flowchart diagram of manufacturing cloud ERP migration case study from local servers to the cloud",
+                "caption": "Illustration of the transition architecture from local servers to a modern cloud environment for manufacturing business systems.",
+                "width": 1000,
+                "height": 600
+            },
+            {
+                "type": "p",
+                "text": "In enterprise-scale projects, moving infrastructure is not just about renting new servers, but rather reorganizing deployment logic and data connectivity. You can learn more about in-depth large-scale software architecture in the Enterprise Web Application Development: System & Cost Guide before executing an infrastructure overhaul."
+            },
+            {
+                "type": "p",
+                "text": "Editorial Note: PT Logam Maju Bersama's scenario in this article is an illustrative case study compiled from a combination of real project patterns, IT infrastructure provider industry research data, and enterprise system implementation challenges in Indonesia."
+            },
+            {
+                "type": "h2",
+                "text": "Scenario Profile: PT Logam Maju Bersama Physical Server Load"
+            },
+            {
+                "type": "p",
+                "text": "PT Logam Maju Bersama is a precision component manufacturer with 1 main plant and 3 distribution branch offices. For 7 years, all operational activities—ranging from inventory recording, production lines, to receivables billing—relied on a single physical ERP server (on-premise) placed in the factory server room."
+            },
+            {
+                "type": "p",
+                "text": "As transaction volume grew up to 15,000 orders per month and 180 daily active users, the server workload began reaching a saturation point. System failure symptoms began to appear repeatedly:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Server Overload: Every month-end when the accounting team runs the closing balance process, CPU utilization touches 98%, causing warehouse staff to stop inputting shipping data.",
+                    "Single Point of Failure: Air conditioning failure in the server room once triggered a full 6-hour automated shutdown, halting product distribution lines.",
+                    "Manual Backup: The technical team still copies databases to external hard disks daily, without measured disaster recovery testing.",
+                    "Soaring Maintenance Costs: Legacy server spare parts are increasingly scarce and manufacturer hardware warranties have expired."
+                ]
+            },
+            {
+                "type": "h2",
+                "text": "Technical Challenges Before Execution Began"
+            },
+            {
+                "type": "p",
+                "text": "Management desired successful IT modernization without sacrificing daily goods delivery operations. The factory operates in two shifts from Monday to Saturday, making the available maintenance window very tight."
+            },
+            {
+                "type": "p",
+                "text": "The second challenge lay in data integrity. The ERP system's relational database had bloated to 680 GB with complex table relations. Damage or inconsistency of stock data during the transfer process would be fatal to physical inventory calculations in the warehouse."
+            },
+            {
+                "type": "p",
+                "text": "In addition, information asset protection aspects were a concern for the board of directors. Moving financial data outside the local environment requires strict compliance controls as outlined in the Enterprise Web Security Audit Checklist: Secure Systems & Business Data guide to ensure data encryption runs at both the transmission and storage levels."
+            },
+            {
+                "type": "h2",
+                "text": "4 Strategic Steps to Migrate ERP Systems to Cloud Architecture"
+            },
+            {
+                "type": "p",
+                "text": "Instead of doing a raw lift and shift which often triggers capacity waste, the engineering team chose a phased re-platforming approach."
+            },
+            {
+                "type": "ol",
+                "items": [
+                    "Virtual Private Cloud (VPC) and Isolated Network Setup: The cloud environment was built using private subnets for databases and public subnets guarded by Load Balancers and Web Application Farms (WAF). Communication between the physical factory and the cloud network was secured through a dedicated IPsec tunnel VPN.",
+                    "Database Workload Separation (Managed Database Service): The monolithic database was moved to a Managed Relational Database service with multi-zone replication. This setup provides automated hourly snapshot features and automated failover without requiring internal team manual intervention.",
+                    "Asynchronous Data Replication Without Downtime: Initial synchronization was run in the background during normal operational hours. Technical details of moving without interrupting user services follow the rules in the Modernizing Legacy Systems to Cloud Without Downtime: Step-by-Step Guide so that all data differences are synchronized precisely.",
+                    "API Integration and Final Cutover: All warehouse barcode scanner modules were migrated using standardized REST APIs. This interface integration pattern was designed in alignment with the Web System Integration: Practical Steps with Third-Party APIs reference to guarantee fast response times for field terminal devices. The cutover of old lines was done on Sunday night with an actual downtime duration of only 12 minutes."
+                ]
+            },
+            {
+                "type": "h2",
+                "text": "Performance Results and Operational Efficiency Post-Migration"
+            },
+            {
+                "type": "p",
+                "text": "After 6 months of full operation in the new environment, performance evaluations showed a significant surge in system productivity. Referring to field studies on server-to-cloud migration released by IT solution providers such as PT SKT Global Indonesia and Gugik ID, architectural transition has proven to consistently cut routine maintenance costs."
+            },
+            {
+                "type": "p",
+                "text": "Elastic infrastructure support allows the data processing unit to automatically adjust resources following transaction queue spikes. The internal IT team that used to be busy cleaning server fans and monitoring physical temperatures has now shifted focus to developing factory operational automation features."
+            },
+            {
+                "type": "h2",
+                "text": "Cost Efficiency and IT Investment ROI Analysis"
+            },
+            {
+                "type": "p",
+                "text": "Infrastructure migration is often misunderstood as adding new expenditure burdens. In reality, shifting from hardware capital expenditure (CapEx) to flexible operational expenditure (OpEx) yields tangible cloud cost efficiencies when managed with precise calculations."
+            },
+            {
+                "type": "p",
+                "text": "Here is the calculation of real financial savings booked by the company during the first year:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Elimination of Server Capital Expenditure: Cancellation of plans to purchase 2 replacement rack server units worth IDR 180,000,000.",
+                    "Reduction of Electricity & Facility Costs: Reduction of server room AC and industrial UPS electricity power averaging IDR 4,200,000 per month.",
+                    "Third-Party License & Maintenance Efficiency: Eliminating third-party hardware emergency maintenance contracts that consumed a budget of IDR 35,000,000 per year."
+                ]
+            },
+            {
+                "type": "p",
+                "text": "Although there was a cloud service rental cost of around IDR 11,500,000 per month, total IT operational expenses dropped by 35% compared to the accumulated maintenance costs of previous local servers. With a total initial migration cost of IDR 65,000,000 (configuration services, security audits, and staff training), the IT investment ROI was achieved in the 11th month post full launch."
+            },
+            {
+                "type": "h2",
+                "text": "Practical Lessons to Avoid Cost Traps"
+            },
+            {
+                "type": "p",
+                "text": "This case study provides several important insights for management teams planning to take a similar step:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Beware of Egress Costs and Zombie Storage: One cloud budget trap is data egress costs and forgotten old storage volumes. Create periodic retention lifecycle rules to delete backup snapshots older than 30 days.",
+                    "Avoid Over-Provisioning: The main advantage of cloud is elasticity. Start from a measured compute capacity according to normal needs, then activate auto-scaling features when workloads peak. Statistically renting gigantic capacity servers only moves old waste to monthly bills.",
+                    "Consider Local Network Quality: Full migration to the cloud demands stability in factory internet connections. Install secondary internet lines from different providers (dual WAN failover) so that warehouse operator connectivity to the cloud system is never cut off."
+                ]
+            },
+            {
+                "type": "p",
+                "text": "🛒 Related product recommendations"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Hostinger Cloud Hosting",
+                    "Hostinger Agency Hosting"
+                ]
+            },
+            {
+                "type": "p",
+                "text": "Disclosure: some of the links above are affiliate links. We may earn a commission at no additional cost to you."
+            },
+            {
+                "type": "h2",
+                "text": "FAQ Regarding ERP Cloud Migration"
+            },
+            {
+                "type": "h3",
+                "text": "How long is the average ERP cloud migration process?"
+            },
+            {
+                "type": "p",
+                "text": "The entire process usually takes 4 to 12 weeks. The longest stages lie in data schema audits, performance testing, and old data cleaning, while the final cutover process generally only takes a few hours outside of peak hours."
+            },
+            {
+                "type": "h3",
+                "text": "How to ensure business operations keep running during migration?"
+            },
+            {
+                "type": "p",
+                "text": "Use continuous asynchronous data replication techniques (Continuous Data Replication). While synchronization is ongoing, users continue activities on the old system. The new system only takes over when data in both environments are precisely identical."
+            },
+            {
+                "type": "h3",
+                "text": "Must mid-size business applications always use large hyperscalers?"
+            },
+            {
+                "type": "p",
+                "text": "Not always. For internal web systems that require managed scalability with transparent costs without enterprise network configuration complexities, services like Hostinger Cloud Hosting can be an economical alternative before moving to more complex multi-service architectures."
+            },
+            {
+                "type": "h3",
+                "text": "Is business data safe when stored in a cloud environment?"
+            },
+            {
+                "type": "p",
+                "text": "Leading cloud providers hold high-level global compliance certifications. The key to data security lies in user access control configurations (IAM), implementation of layered firewalls, and data encryption both in transit and at rest on disks."
+            }
+        ]
+    },
+    "id": {
+        "title": "Studi Kasus Migrasi Cloud ERP: Efisiensi Biaya",
+        "description": "Studi kasus migrasi cloud sistem ERP: pelajari langkah teknis, efisiensi biaya cloud 35%, peningkatan kecepatan sistem, dan cara hitung ROI investasi IT.",
+        "excerpt": "Pelajari studi kasus migrasi sistem ERP manufaktur dari server lokal ke cloud untuk memangkas biaya operasional dan mendongkrak performa.",
+        "categoryLabel": "Pengembangan Website & Sistem Web Bisnis Kustom",
+        "keywords": [
+            "studi kasus migrasi cloud",
+            "Pengembangan Website & Sistem Web Bisnis Kustom"
+        ],
+        "blocks": [
+            {
+                "type": "p",
+                "text": "Menjalankan sistem inti bisnis di atas server lokal yang menua sering kali menjadi bom waktu bagi kelancaran operasional. Melalui studi kasus migrasi cloud ini, Anda dapat melihat gambaran konkret bagaimana sebuah perusahaan manufaktur keluar dari jebakan server fisik yang lambat, menekan biaya pemeliharaan, serta membangun pondasi infrastruktur yang tahan banting."
+            },
+            {
+                "type": "image",
+                "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Diagram alur studi kasus migrasi cloud sistem ERP manufaktur dari server lokal ke cloud",
+                "caption": "Ilustrasi arsitektur transisi migrasi server lokal menuju lingkungan cloud modern untuk sistem bisnis manufaktur.",
+                "width": 1000,
+                "height": 600
+            },
+            {
+                "type": "p",
+                "text": "Dalam proyek skala korporasi, memindahkan infrastruktur tidak sekadar menyewa server baru, melainkan menata ulang logika deployment dan konektivitas data. Pemahaman mendalam mengenai arsitektur perangkat lunak skala besar dapat Anda pelajari lebih lanjut pada panduan Pengembangan Aplikasi Web Enterprise: Panduan Sistem & Biaya sebelum mengeksekusi perombakan infrastruktur."
+            },
+            {
+                "type": "p",
+                "text": "Catatan Redaksi: Skenario PT Logam Maju Bersama dalam artikel ini merupakan studi kasus ilustratif yang disusun berdasarkan gabungan pola proyek nyata, data riset industri penyedia infrastruktur IT, dan tantangan implementasi sistem enterprise di Indonesia."
+            },
+            {
+                "type": "h2",
+                "text": "Profil Skenario: Beban Server Fisik PT Logam Maju Bersama"
+            },
+            {
+                "type": "p",
+                "text": "PT Logam Maju Bersama adalah produsen komponen presisi dengan 1 pabrik utama dan 3 kantor cabang distribusi. Selama 7 tahun, seluruh kegiatan operasional—mulai dari pencatatan inventori, jalur produksi, hingga penagihan piutang—mengandalkan satu server ERP fisik (on-premise) yang ditempatkan di ruang server pabrik."
+            },
+            {
+                "type": "p",
+                "text": "Seiring bertambahnya volume transaksi hingga 15.000 pesanan per bulan dan 180 pengguna aktif harian, beban kerja server mulai mencapai titik jenuh. Gejala kegagalan sistem mulai muncul secara berulang:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Server Overload: Setiap akhir bulan saat tim akuntansi menjalankan proses closing balance , utilisasi CPU menyentuh angka 98%, membuat staf gudang terhenti menginput data pengiriman.",
+                    "Single Point of Failure: Kegagalan pendingin ruangan di ruang server pernah memicu shutdown otomatis selama 6 jam penuh, menghentikan jalur distribusi produk.",
+                    "Pencadangan Manual: Tim teknis masih menyalin basis data ke external hard disk harian, tanpa uji coba pemulihan bencana ( disaster recovery ) yang terukur.",
+                    "Biaya Perawatan Melambung: Suku cadang server lawas semakin langka dan garansi perangkat keras pabrikan telah habis."
+                ]
+            },
+            {
+                "type": "h2",
+                "text": "Tantangan Teknis Sebelum Eksekusi Dimulai"
+            },
+            {
+                "type": "p",
+                "text": "Manajemen menginginkan keberhasilan modernisasi IT tanpa mengorbankan jalannya pengiriman barang harian. Pabrik beroperasi dalam dua shift dari Senin hingga Sabtu, sehingga jendela pemeliharaan ( maintenance window ) yang tersedia sangat terbatas."
+            },
+            {
+                "type": "p",
+                "text": "Tantangan kedua berada pada integritas data. Basis data relasional sistem ERP telah membengkak hingga 680 GB dengan relasi tabel yang rumit. Kerusakan atau ketidakkonsistenan data stok selama proses transfer akan berakibat fatal pada perhitungan inventori fisik di gudang."
+            },
+            {
+                "type": "p",
+                "text": "Selain itu, aspek proteksi aset informasi menjadi kekhawatiran dewan direksi. Memindahkan data finansial ke luar lingkungan lokal memerlukan kontrol kepatuhan ketat sebagaimana diuraikan dalam panduan Checklist Audit Keamanan Web Enterprise: Amankan Sistem & Data Bisnis untuk memastikan enkripsi data berjalan di level transmisi maupun penyimpanan."
+            },
+            {
+                "type": "h2",
+                "text": "4 Langkah Strategis Migrasi Sistem ERP ke Arsitektur Cloud"
+            },
+            {
+                "type": "p",
+                "text": "Alih-alih melakukan lift and shift mentah-mentah yang sering memicu pemborosan kapasitas, tim engineering memilih pendekatan re-platforming bertahap."
+            },
+            {
+                "type": "ol",
+                "items": [
+                    "Penataan Virtual Private Cloud (VPC) dan Jaringan Terisolasi: Lingkungan cloud dibangun menggunakan subnet privat untuk basis data dan subnet publik yang dijaga oleh Load Balancer dan Web Application Firewall (WAF). Komunikasi antara pabrik fisik dan jaringan cloud diamankan melalui VPN terowongan IPsec khusus.",
+                    "Pemisahan Beban Basis Data (Managed Database Service): Basis data monolitik dipindahkan ke layanan Managed Relational Database dengan replikasi multi-zona. Pengaturan ini menyediakan fitur automated snapshot per jam dan failover otomatis tanpa memerlukan intervensi manual tim internal.",
+                    "Replikasi Data Asinkron Tanpa Downtime: Sinkronisasi awal dijalankan di latar belakang selama jam operasional normal. Detail teknis pemindahan tanpa memutus layanan pengguna mengikuti kaidah pada panduan Modernisasi Sistem Legacy ke Cloud Tanpa Downtime: Panduan Step-by-Step sehingga seluruh selisih data tersinkronisasi secara presisi.",
+                    "Integrasi API dan Cutover Final: Seluruh modul pemindai barcode gudang dialihkan menggunakan REST API terstandarisasi. Pola integrasi antarmuka ini dirancang selaras dengan acuan praktis Integrasi Sistem Web: Langkah Praktis dengan API Pihak Ketiga guna menjamin respon cepat perangkat terminal lapangan. Pemutusan jalur lama ( cutover ) dilakukan pada hari Minggu malam dengan durasi downtime riil hanya 12 menit."
+                ]
+            },
+            {
+                "type": "h2",
+                "text": "Hasil Kinerja dan Efisiensi Operasional Pasca Migrasi"
+            },
+            {
+                "type": "p",
+                "text": "Setelah 6 bulan beroperasi penuh di lingkungan baru, evaluasi kinerja menunjukkan lonjakan produktivitas sistem yang signifikan. Mengacu pada studi lapangan migrasi server ke cloud yang dirilis penyedia solusi IT seperti PT SKT Global Indonesia dan Gugik ID, transisi arsitektur terbukti memangkas biaya pemeliharaan rutin secara konsisten."
+            },
+            {
+                "type": "p",
+                "text": "Dukungan infrastruktur elastis memungkinkan unit pengolahan data menyesuaikan sumber daya secara otomatis mengikuti lonjakan antrean transaksi. Tim IT internal yang tadinya sibuk membersihkan kipas server dan memantau suhu fisik kini beralih fokus mengembangkan fitur automasi operasional pabrik."
+            },
+            {
+                "type": "h2",
+                "text": "Analisis Efisiensi Biaya dan ROI Investasi IT"
+            },
+            {
+                "type": "p",
+                "text": "Migrasi infrastruktur sering disalahartikan sebagai penambahan beban pengeluaran baru. Pada kenyataannya, pergeseran dari modal belanja perangkat (CapEx) ke biaya operasional fleksibel (OpEx) menghasilkan efisiensi biaya cloud yang nyata bila dikelola dengan kalkulasi tepat."
+            },
+            {
+                "type": "p",
+                "text": "Berikut kalkulasi penghematan finansial riil yang dibukukan perusahaan selama tahun pertama:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Peniadaan Belanja Modal Server: Pembatalan rencana pembelian 2 unit server rack pengganti senilai Rp180.000.000.",
+                    "Penurunan Biaya Listrik & Fasilitas: Pengurangan daya listrik AC ruang server dan UPS industri senilai rata-rata Rp4.200.000 per bulan.",
+                    "Efisiensi Lisensi & Maintenance Pihak Ketiga: Menghapus kontrak pemeliharaan darurat perangkat keras pihak ketiga yang memakan anggaran Rp35.000.000 per tahun."
+                ]
+            },
+            {
+                "type": "p",
+                "text": "Meskipun terdapat biaya sewa layanan cloud sekitar Rp11.500.000 per bulan, total pengeluaran operasional IT turun sebesar 35% dibandingkan akumulasi biaya pemeliharaan server lokal terdahulu. Dengan total biaya migrasi awal sebesar Rp65.000.000 (jasa konfigurasi, audit keamanan, dan pelatihan staf), roi investasi it tercapai pada bulan ke-11 pasca peluncuran penuh."
+            },
+            {
+                "type": "h2",
+                "text": "Pelajaran Praktis untuk Menghindari Jebakan Biaya"
+            },
+            {
+                "type": "p",
+                "text": "Studi kasus ini memberikan beberapa wawasan penting bagi tim manajemen yang berencana mengambil langkah serupa:"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Waspadai Biaya Egress dan Storage Zombie: Salah satu jebakan anggaran cloud adalah biaya transfer data keluar ( data egress ) dan volume penyimpanan lama yang lupa dihapus. Buat aturan siklus retensi berkala untuk menghapus snapshot cadangan yang berumur lebih dari 30 hari.",
+                    "Hindari Over-Provisioning: Keuntungan utama cloud adalah elastisitas. Mulailah dari kapasitas komputasi yang terukur sesuai kebutuhan normal, lalu aktifkan fitur auto-scaling saat beban kerja memuncak. Menyewa server berkapasitas raksasa secara statis hanya memindahkan pemborosan lama ke tagihan bulanan.",
+                    "Pertimbangkan Kualitas Jaringan Lokal: Migrasi penuh ke cloud menuntut kestabilan koneksi internet pabrik. Pasang jalur internet sekunder dari penyedia berbeda ( dual WAN failover ) agar konektivitas operator gudang menuju sistem cloud tidak pernah terputus."
+                ]
+            },
+            {
+                "type": "p",
+                "text": "🛒 Rekomendasi produk terkait"
+            },
+            {
+                "type": "ul",
+                "items": [
+                    "Hostinger Cloud Hosting",
+                    "Hostinger Agency Hosting"
+                ]
+            },
+            {
+                "type": "p",
+                "text": "Pengungkapan: sebagian link di atas adalah link affiliate. Kami bisa mendapat komisi tanpa biaya tambahan untuk Anda."
+            },
+            {
+                "type": "h2",
+                "text": "Tanya Jawab Seputar Migrasi Cloud ERP"
+            },
+            {
+                "type": "h3",
+                "text": "Berapa lama rata-rata proses migrasi cloud sistem ERP dilakukan?"
+            },
+            {
+                "type": "p",
+                "text": "Proses menyeluruh biasanya membutuhkan waktu 4 hingga 12 minggu. Tahapan terlama terletak pada audit skema data, pengujian performa, dan pembersihan data lama, sedangkan proses cutover final umumnya hanya memerlukan waktu beberapa jam di luar jam sibuk."
+            },
+            {
+                "type": "h3",
+                "text": "Bagaimana cara memastikan operasional bisnis tetap berjalan saat migrasi?"
+            },
+            {
+                "type": "p",
+                "text": "Gunakan teknik replikasi basis data asinkron berkelanjutan ( Continuous Data Replication ). Selama sinkronisasi berlangsung, pengguna tetap beraktivitas di sistem lama. Sistem baru hanya mengambil alih saat data kedua lingkungan telah identik secara presisi."
+            },
+            {
+                "type": "h3",
+                "text": "Apakah aplikasi bisnis skala menengah harus selalu memakai hyperscaler besar?"
+            },
+            {
+                "type": "p",
+                "text": "Tidak selalu. Untuk sistem web internal yang membutuhkan skalabilitas terkelola dengan biaya transparan tanpa kerumitan konfigurasi jaringan enterprise, layanan seperti Hostinger Cloud Hosting dapat menjadi alternatif ekonomis sebelum beralih ke arsitektur multi-layanan yang lebih kompleks."
+            },
+            {
+                "type": "h3",
+                "text": "Apakah data bisnis aman disimpan di lingkungan cloud?"
+            },
+            {
+                "type": "p",
+                "text": "Penyedia cloud terkemuka memegang sertifikasi kepatuhan global tingkat tinggi. Kunci keamanan data berada pada konfigurasi kontrol akses pengguna (IAM), penerapan firewall berlapis, dan enkripsi data saat transit maupun saat tersimpan di disk."
+            }
+        ]
+    }
+}
