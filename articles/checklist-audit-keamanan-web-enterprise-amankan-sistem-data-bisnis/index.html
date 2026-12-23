@@ -32,6 +32,19 @@
     <meta property="article:modified_time" content="2026-12-05">
     <meta name="twitter:card" content="summary_large_image">
 
+    <!-- Google Analytics 4 (fatihroihan.site) + event klik WhatsApp sebagai prospek -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BKVRR6ZTV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-7BKVRR6ZTV');
+        document.addEventListener('click', function (e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"], a[href*="whatsapp.com"]') : null;
+            if (a) gtag('event', 'klik_whatsapp', { link_url: a.href, page_path: location.pathname });
+        });
+    </script>
+
     <script>
         (function () {
             try {
