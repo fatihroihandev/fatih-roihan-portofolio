@@ -303,6 +303,7 @@ export const translations = {
         "footer.whatsapp": "WhatsApp",
         "footer.email": "Email",
         "footer.rights": "All rights reserved.",
+        "footer.privacy": "Privacy Policy",
 
         "contact.subject": "Website project inquiry",
         "contact.body": "Hi Fatih,\n\nI'd like to discuss a website project.\n\nBusiness / brand:\nWhat I need:\nTarget timeline (optional):\n",
@@ -619,6 +620,7 @@ export const translations = {
         "footer.whatsapp": "WhatsApp",
         "footer.email": "Email",
         "footer.rights": "Hak cipta dilindungi.",
+        "footer.privacy": "Kebijakan Privasi",
 
         "contact.subject": "Pertanyaan proyek website",
         "contact.body": "Halo Fatih,\n\nSaya ingin mendiskusikan proyek website.\n\nBisnis / brand:\nKebutuhan saya:\nTarget waktu (opsional):\n",
