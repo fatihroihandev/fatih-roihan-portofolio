@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-static-lang="en" data-alt-url_id="../../id/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/" data-title_en="Microservices vs Monolith: Which Web Architecture Wins? | Fatih Roihan">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Microservices vs Monolith: Which Web Architecture Wins? | Fatih Roihan</title>
+    <meta name="description" content="Struggling between microservices and monolith? Learn architecture comparisons, pros, cons, and a guide to choosing the right one for your business.">
+    <meta name="author" content="Fatih Roihan">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#07070A">
+
+    <link rel="canonical" href="https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/">
+    <link rel="alternate" hreflang="en" href="https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/">
+    <link rel="alternate" hreflang="id" href="https://fatihroihan.site/id/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/">
+    <link rel="alternate" hreflang="x-default" href="https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/">
+
+    <link rel="icon" type="image/png" href="../../assets/images/favicon-besar.png">
+
+    <meta property="og:title" content="Microservices vs Monolith: Which Web Architecture Wins? | Fatih Roihan">
+    <meta property="og:description" content="Struggling between microservices and monolith? Learn architecture comparisons, pros, cons, and a guide to choosing the right one for your business.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Fatih Roihan">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="id_ID">
+    <meta property="article:published_time" content="2026-12-31">
+    <meta property="article:modified_time" content="2026-12-31">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Google Analytics 4 (fatihroihan.site) + event klik WhatsApp sebagai prospek -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7BKVRR6ZTV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-7BKVRR6ZTV');
+        document.addEventListener('click', function (e) {
+            var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"], a[href*="whatsapp.com"]') : null;
+            if (a) gtag('event', 'klik_whatsapp', { link_url: a.href, page_path: location.pathname });
+        });
+    </script>
+
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('fr-theme');
+                var theme = stored === 'light' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', theme);
+                document.documentElement.classList.add('js');
+            } catch (e) {}
+        })();
+    </script>
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "BlogPosting",
+            "@id": "https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/#article",
+            "headline": "Microservices vs Monolith: Which Web Architecture Wins?",
+            "description": "Struggling between microservices and monolith? Learn architecture comparisons, pros, cons, and a guide to choosing the right one for your business.",
+            "image": {
+                "@type": "ImageObject",
+                "url": "https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=1200&q=80",
+                "width": 1200,
+                "height": 630
+            },
+            "datePublished": "2026-12-31",
+            "dateModified": "2026-12-31",
+            "inLanguage": "en",
+            "author": {
+                "@type": "Person",
+                "@id": "https://fatihroihan.site/#person",
+                "name": "Fatih Roihan",
+                "url": "https://fatihroihan.site/",
+                "jobTitle": "Freelance Website Developer",
+                "sameAs": [
+                    "https://www.linkedin.com/in/fatih-roihan-909173308",
+                    "https://github.com/fatihroihandev"
+                ]
+            },
+            "publisher": {
+                "@type": "Person",
+                "@id": "https://fatihroihan.site/#person",
+                "name": "Fatih Roihan"
+            },
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/"
+            },
+            "keywords": "microservices vs monolit, Pengembangan Website & Sistem Web Bisnis Kustom"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://fatihroihan.site/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Articles",
+                    "item": "https://fatihroihan.site/articles/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Microservices vs Monolith: Which Web Architecture Wins?",
+                    "item": "https://fatihroihan.site/articles/microservices-vs-monolit-mana-arsitektur-web-paling-tepat/"
+                }
+            ]
+        }
+    ]
+}
+    </script>
+
+    <link rel="preload" href="../../assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../assets/css/fonts.css">
+    <link rel="stylesheet" href="../../assets/css/reset.css">
+    <link rel="stylesheet" href="../../assets/css/variables.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/responsive.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="../../" class="navbar__logo">Fatih Roihan</a>
+
+            <div id="primary-navigation" class="navbar__menu">
+                <ul class="navbar__links">
+                    <li><a href="../../#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="../../portfolio/" data-i18n="nav.work">Portfolio</a></li>
+                    <li><a href="../../#process" data-i18n="nav.process">Process</a></li>
+                    <li><a href="../../#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="../../articles/" data-i18n="nav.articles">Articles</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar__actions">
+                <div class="lang-switch" role="group" aria-label="Language">
+                    <button type="button" class="lang-switch__option" data-lang-option="id" aria-pressed="false" lang="id">ID</button>
+                    <button type="button" class="lang-switch__option" data-lang-option="en" aria-pressed="true" lang="en">EN</button>
+                </div>
+
+                <button type="button" class="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+                    <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+
+                <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project."
+                    class="button button--primary navbar__cta" data-contact="whatsapp" data-i18n="nav.cta"
+                    data-track="whatsapp_click" data-track-location="navbar" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+
+                <button class="navbar__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                    aria-controls="primary-navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <header class="article-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../">Home</a>
+                    <span class="breadcrumb__sep">/</span>
+                    <a href="../">Articles</a>
+                    <span class="breadcrumb__sep">/</span>
+                    <span aria-current="page">Microservices vs Monolith: Which Web Architecture Wins?</span>
+                </nav>
+                <div class="article-header">
+                    <div class="article-header__meta">
+                        <span class="project__kind">Pengembangan Website &amp; Sistem Web Bisnis Kustom</span>
+                        <time datetime="2026-12-31">Dec 31, 2026</time>
+                        <span>·</span>
+                        <span>7 min read</span>
+                    </div>
+                    <h1 class="article-header__title">Microservices vs Monolith: Which Web Architecture Wins?</h1>
+                    <p class="article-header__desc">Struggling between microservices and monolith? Learn architecture comparisons, pros, cons, and a guide to choosing the right one for your business.</p>
+                </div>
+            </div>
+        </header>
+
+        <div class="container article-layout">
+            <article class="article-main">
+                <figure class="article-cover">
+                    <img src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 980px) 100vw, 860px" width="1200" height="630" fetchpriority="high" decoding="async" alt="Diagram perbandingan arsitektur microservices vs monolit untuk aplikasi web bisnis">
+                    <figcaption>Perbandingan arsitektur monolit dan microservices dalam pengembangan sistem aplikasi web enterprise.</figcaption>
+                </figure>
+
+                <div class="article-prose">
+                    <p>Choosing between microservices vs monolith is often a major dilemma when designing enterprise web application development. Monolith offers initial simplicity with the entire codebase unified in a single deployment unit. Conversely, microservices break the application down into small, independent services connected via a network.</p>
+                    <figure class="article-figure">
+    <img src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 980px) 100vw, 760px" width="1000" height="600" loading="lazy" decoding="async" alt="Comparison diagram of microservices vs monolith architecture for business web applications">
+    <figcaption>Comparison of monolith and microservices architecture in enterprise web application system development.</figcaption>
+</figure>
+                    <p>This architectural decision directly impacts feature release speed, server infrastructure costs, and your engineering team's scalability. The wrong choice can lead to wasted cloud budgets or complexity traps that paralyze productivity.</p>
+                    <h2 id="understanding-monolith-and-microservices-architecture">Understanding Monolith and Microservices Architecture</h2>
+                    <p>In traditional web application architecture, the monolith approach integrates business logic components, databases, server-side UI, and API integration into a single execution unit. When you update code, the entire application must be recompiled and redeployed simultaneously. This approach is highly advantageous during early stages because inter-module communication occurs directly in computer memory (in-process calls) without network latency.</p>
+                    <p>Meanwhile, microservices divide application domains into separate repositories and processes. Each service manages its own database (database-per-service pattern) and communicates via REST protocols, gRPC, or message brokers like Apache Kafka. According to Martin Fowler's software architecture guide, organizations should start with a monolith application first unless business complexity is already very high and requires strict module boundaries.</p>
+                    <p>When development teams grow from 5 people to dozens of engineers, monoliths can create deployment bottlenecks if not managed with a clean modular architecture. On the other hand, adopting microservices too early without DevOps team readiness simply shifts code complexity into infrastructure operational complexity.</p>
+                    <h2 id="microservices-vs-monolith-comparison-table">Microservices vs Monolith Comparison Table</h2>
+                    <p>The following table summarizes the technical and operational differences between monolithic and microservices architecture based on distributed system research observations:</p>
+                    <h2 id="monolithic-advantages-and-its-biggest-challenges">Monolithic Advantages and Its Biggest Challenges</h2>
+                    <p>Understanding monolithic advantages helps you see that this architecture is not outdated technology, but rather a strategic choice that is highly efficient for the majority of digital products. Its primary advantage lies in ease of initial development. Developers only need to run a single local repository, debug with a single stack trace, and test the entire business flow without thinking about message queues or inter-system network failures.</p>
+                    <ul>
+    <li>Data Transaction Simplicity: Using a single relational database allows complex JOIN queries and ACID transactions to run atomically without worrying about SAGA patterns.</li>
+    <li>Affordable Infrastructure Costs: Monolithic applications can run optimally on standard VPS or regular hosting services like Hostinger Web Hosting without requiring expensive Kubernetes clusters.</li>
+    <li>Fast Releases: End-to-end business logic changes can be modified by a single team without coordinating API contracts between separate teams.</li>
+</ul>
+                    <p>However, challenges arise when the codebase scale swells. When dozens of developers work on the same code, merge conflicts happen more frequently. A failure in a single function (such as a memory leak in a PDF generator module) risks halting your business's entire main transaction system.</p>
+                    <h2 id="microservices-advantages-and-its-hidden-complexity">Microservices Advantages and Its Hidden Complexity</h2>
+                    <p>The main advantage of microservices lies in technical team autonomy and workload isolation. If an e-commerce checkout feature experiences high traffic spikes during a flash sale, you only need to add instances for the checkout and payment service without needing to replicate user profile modules or product inventory.</p>
+                    <ul>
+    <li>Failure Impact Isolation: A failure in the product recommendation service will not stop customer payment processes in the checkout service.</li>
+    <li>Technology Stack Freedom: Data analytics processing services can use Python, while low-latency API services can be built using Go or Node.js.</li>
+    <li>Independent Deployment: System integration update teams can release new code several times a day without disrupting other services.</li>
+</ul>
+                    <p>Although it looks ideal, microservices bring hidden complexity. Bug tracking requires Distributed Tracing (like Jaeger or OpenTelemetry) because a single user action can pass through dozens of REST API calls. Data is no longer consistent in real-time, adhering instead to eventual consistency, which requires high engineering skill to avoid balance or inventory mismatches.</p>
+                    <h2 id="when-to-use-microservices-vs-monolith-decision-framework">When to Use Microservices vs Monolith? Decision Framework</h2>
+                    <p>The question of when to use microservices or stick with a monolith should not be answered based on industry trends alone, but rather from internal capacity evaluation. Here is a five-criteria framework you can use before making an architectural decision:</p>
+                    <ol>
+    <li>Engineering Team Size and Structure: If your development team is under 15-20 people, monolithic or modular monolith is the most rational choice. Microservices only deliver real efficiency when there are many autonomous teams each fully owning one business domain.</li>
+    <li>DevOps Culture Maturity: Without CI/CD automation, Infrastructure-as-Code (IaC), and centralized log monitoring, migrating to microservices will actually trigger an operational crisis.</li>
+    <li>Traffic Load Characteristics: If your application traffic load is relatively even across every feature, a monolithic application replicated behind a Load Balancer is more than enough. Deep dives into this pattern can be learned in scalable backend architecture guides.</li>
+    <li>Business Domain Complexity: Businesses requiring web system integration with high external-scale APIs and handling millions of independent data points are very suited to microservices.</li>
+    <li>Product Phase: For new products, MVPs, or market testers, choose a monolith. Using microservices from the start often leads to miscalculated service boundaries that trigger expensive architecture overhauls later. This decision goes hand in hand with choosing custom software vs SaaS development models for a company's long-term needs.</li>
+</ol>
+                    <h2 id="monolith-refactoring-strategies-without-disrupting-operations">Monolith Refactoring Strategies Without Disrupting Operations</h2>
+                    <p>If your current business application is already too slow and difficult to develop, the monolit refactoring process should not be done by total overhaul from scratch (rewrite from scratch). That method carries a high risk of triggering project failure.</p>
+                    <p>The best approach is to use the Strangler Fig Pattern. The initial step starts with tidying up internal module boundaries within the monolith (creating a Modular Monolith). Once modules are cleanly isolated and have clear interface contracts, you can move those modules one by one into independent microservices sitting behind an API Gateway.</p>
+                    <p>Long-duration architectural refactoring processes require high concentration for Software Architects and Developers. Workspace comfort support such as using hydraulic or electric standing desks greatly helps maintain the technical team's physical stamina during coding marathons and data migration sessions.</p>
+                    <p>For service-provider scales or software agencies managing many monolithic and microservices client applications, using trusted platforms like Hostinger Agency Hosting can simplify server management and team access control.</p>
+                    <ul>
+    <li>Web System Integration: Practical Steps with Third-Party APIs</li>
+</ul>
+                    <p>🛒 Related product recommendations</p>
+                    <ul>
+    <li>Hostinger Web Hosting</li>
+    <li>Hostinger Agency Hosting</li>
+</ul>
+                    <p>Disclosure: some of the links above are affiliate links. We may earn a commission at no additional cost to you.</p>
+                    <h2 id="faq-regarding-microservices-vs-monolith">FAQ Regarding Microservices vs Monolith</h2>
+                    <h3 id="are-microservices-always-faster-than-monoliths">Are microservices always faster than monoliths?</h3>
+                    <p>Not always. In terms of latency per data call, monolithic is faster because inter-module communication happens directly in server memory. Microservices add network latency overhead to every communication between services via API or internal cloud networks.</p>
+                    <h3 id="should-startup-businesses-use-microservices">Should startup businesses use microservices?</h3>
+                    <p>The majority of startups are advised to start with monolithic architecture. Startup initial focus is product market validation speed. Using microservices early increases operational complexity and slows feature release flows without providing significant business advantages.</p>
+                    <h3 id="what-is-a-modular-monolith-and-why-is-it-used-as-an-alternative">What is a Modular Monolith and why is it used as an alternative?</h3>
+                    <p>A Modular Monolith is a single application architecture that has strict module boundary structures at the code level. This pattern provides code neatness and domain isolation ease resembling microservices, but without distributed infrastructure operational complexity.</p>
+                    <h3 id="when-is-the-most-appropriate-time-to-move-a-monolith-to-microservices">When is the most appropriate time to move a monolith to microservices?</h3>
+                    <p>Migration is most appropriately done when applications experience specific scale bottlenecks on certain modules, engineering teams grow large enough that deployment conflicts frequently occur, and internal DevOps infrastructure is mature with testing automation and monitoring.</p>
+                </div>
+
+                <aside class="article-cta-box" aria-labelledby="article-cta-heading">
+                    <p class="eyebrow">Project Consultation</p>
+                    <h2 id="article-cta-heading">Need a website or custom system like this?</h2>
+                    <p>Discuss your website or internal system goals directly on WhatsApp. No complex technical brief required.</p>
+                    <div>
+                        <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project." class="button button--primary" data-track="whatsapp_click" data-track-location="article-microservices-vs-monolit-mana-arsitektur-web-paling-tepat" target="_blank" rel="noopener noreferrer">Discuss Your Project on WhatsApp</a>
+                    </div>
+                </aside>
+            </article>
+
+            <aside class="article-sidebar" aria-label="Table of contents & author">
+                <div class="sidebar-card">
+                    <h2 class="sidebar-card__title">On This Page</h2>
+                    <ul class="toc-list">
+                        <li><a href="#understanding-monolith-and-microservices-architecture">Understanding Monolith and Microservices Architecture</a></li>
+                        <li><a href="#microservices-vs-monolith-comparison-table">Microservices vs Monolith Comparison Table</a></li>
+                        <li><a href="#monolithic-advantages-and-its-biggest-challenges">Monolithic Advantages and Its Biggest Challenges</a></li>
+                        <li><a href="#microservices-advantages-and-its-hidden-complexity">Microservices Advantages and Its Hidden Complexity</a></li>
+                        <li><a href="#when-to-use-microservices-vs-monolith-decision-framework">When to Use Microservices vs Monolith? Decision Framework</a></li>
+                        <li><a href="#monolith-refactoring-strategies-without-disrupting-operations">Monolith Refactoring Strategies Without Disrupting Operations</a></li>
+                        <li><a href="#faq-regarding-microservices-vs-monolith">FAQ Regarding Microservices vs Monolith</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-card">
+                    <h2 class="sidebar-card__title">Written By</h2>
+                    <p><strong>Fatih Roihan</strong> — Freelance website developer & digital solutions engineer building high-performance websites and custom business systems.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project." class="text-link" data-track="whatsapp_click" data-track-location="article-sidebar" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <section class="section section--tint" aria-labelledby="related-articles-title">
+            <div class="container">
+                <header class="section-header">
+                    <p class="eyebrow">Further Reading</p>
+                    <h2 id="related-articles-title" class="section-title">More Articles &amp; <span>Insights.</span></h2>
+                </header>
+                <div class="articles-grid">
+                    <article class="article-card" data-category="web-strategy">
+                        <a href="../../articles/automated-testing-web-5-strategi-mencegah-bug-sistem-bisnis/" class="article-card__media">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 720px) 100vw, (max-width: 1180px) 50vw, 420px" width="1200" height="630" loading="lazy" decoding="async"
+                                alt="Diagram alur automated testing web dan pipeline pengujian sistem web bisnis" class="article-card__img">
+                        </a>
+                        <div class="article-card__body">
+                            <div class="article-card__meta">
+                                <span class="project__kind">Pengembangan Website &amp; Sistem Web Bisnis Kustom</span>
+                                <time datetime="2026-12-29">Dec 29, 2026</time>
+                                <span>·</span>
+                                <span>7 min read</span>
+                            </div>
+                            <h3 class="article-card__title">
+                                <a href="../../articles/automated-testing-web-5-strategi-mencegah-bug-sistem-bisnis/">Automated Web Testing: 5 Strategies to Prevent Bugs</a>
+                            </h3>
+                            <p class="article-card__excerpt">Releasing new features to production often carries the risk of introducing bugs that damage core business functions. Automated web testing is a crucial step to run software tests automatically.</p>
+                            <div class="article-card__footer">
+                                <a href="../../articles/automated-testing-web-5-strategi-mencegah-bug-sistem-bisnis/" class="text-link">Read Article</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="article-card" data-category="web-strategy">
+                        <a href="../../articles/estimasi-biaya-software-kustom-checklist-budgeting-cto/" class="article-card__media">
+                            <img src="https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" srcset="https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&amp;fit=crop&amp;w=480&amp;q=80 480w, https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1585776245991-cf89dd7fc73a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width: 720px) 100vw, (max-width: 1180px) 50vw, 420px" width="1200" height="630" loading="lazy" decoding="async"
+                                alt="Tim IT sedang meninjau dokumen estimasi biaya software kustom dan kalkulasi man-month di papan tulis" class="article-card__img">
+                        </a>
+                        <div class="article-card__body">
+                            <div class="article-card__meta">
+                                <span class="project__kind">Pengembangan Website &amp; Sistem Web Bisnis Kustom</span>
+                                <time datetime="2026-12-26">Dec 26, 2026</time>
+                                <span>·</span>
+                                <span>7 min read</span>
+                            </div>
+                            <h3 class="article-card__title">
+                                <a href="../../articles/estimasi-biaya-software-kustom-checklist-budgeting-cto/">Custom Software Cost Estimation: A CTO Budgeting Guide</a>
+                            </h3>
+                            <p class="article-card__excerpt">A complete guide for CTOs and IT managers to calculate custom software costs accurately, featuring scope checklists, man-month formulas, and enterprise budgeting.</p>
+                            <div class="article-card__footer">
+                                <a href="../../articles/estimasi-biaya-software-kustom-checklist-budgeting-cto/" class="text-link">Read Article</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <div class="site-footer__brand">
+                <a href="../../" class="navbar__logo">Fatih Roihan</a>
+                <p data-i18n="footer.desc">Freelance web developer building websites, business systems, and digital products for clients in Indonesia and worldwide.</p>
+            </div>
+
+            <nav class="site-footer__col" aria-label="Navigate">
+                <h2 class="site-footer__heading" data-i18n="footer.nav">Navigate</h2>
+                <ul>
+                    <li><a href="../../#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="../../portfolio/" data-i18n="nav.work">Portfolio</a></li>
+                    <li><a href="../../#process" data-i18n="nav.process">Process</a></li>
+                    <li><a href="../../#about" data-i18n="nav.about">About</a></li>
+                    <li><a href="../../articles/" data-i18n="nav.articles">Articles</a></li>
+                </ul>
+            </nav>
+
+            <div class="site-footer__col">
+                <h2 class="site-footer__heading" data-i18n="footer.contact">Contact</h2>
+                <ul>
+                    <li><a href="https://wa.me/628818227834?text=Hi%20Fatih%2C%20I'm%20interested%20in%20your%20freelance%20services%20and%20would%20like%20to%20discuss%20my%20website%20project."
+                            data-contact="whatsapp" data-track="whatsapp_click" data-track-location="footer" target="_blank" rel="noopener noreferrer" data-i18n="footer.whatsapp">WhatsApp</a></li>
+                    <li><a href="mailto:roihandev99@gmail.com?subject=Website%20project%20inquiry&amp;body=Hi%20Fatih%2C%0A%0AI'd%20like%20to%20discuss%20a%20website%20project.%0A%0ABusiness%20%2F%20brand%3A%0AWhat%20I%20need%3A%0ATarget%20timeline%20(optional)%3A%0A" data-contact="email" data-track="email_click" data-track-location="footer" data-i18n="footer.email">Email</a></li>
+                    <li><a href="https://www.linkedin.com/in/fatih-roihan-909173308" data-track="linkedin_click" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/fatihroihandev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container site-footer__bottom">
+            <p>&copy; <span id="current-year">2026</span> Fatih Roihan. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <script type="module" src="../../assets/js/main.js"></script>
+</body>
+
+</html>
